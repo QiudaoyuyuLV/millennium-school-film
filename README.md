@@ -2,7 +2,9 @@
 
 > **私有仓库。** 西敏寺短片《千禧校园》（项目编号 ARI-8）的源码、场景、文档、进度笔记、预览图与对比表。
 >
-> 因 GitHub 免费版 LFS 存储约 1 GB，历史中间版本的 `.blend`、日志里的传输压缩包，以及已解压的材质源 zip 没有推上来。完整清单见 [`MANIFEST_NOT_UPLOADED.md`](MANIFEST_NOT_UPLOADED.md)。这些文件仍完整保留在制作目录，没有删除、也没有移动。
+> **接手入口：请先读 [`AGENTS.md`](AGENTS.md)。**
+>
+> GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽**，同一账号下所有仓库共享（官方文档：https://docs.github.com/en/billing/concepts/product-billing/git-lfs）。先前文档曾误写成「免费版约 1 GB」，那是写文档时的错误。本仓库按用户「只要最新」的决定，只收录最新版本；历史中间版本的 `.blend`、日志里的传输压缩包，以及材质源 zip 没有推上来。完整清单见 [`MANIFEST_NOT_UPLOADED.md`](MANIFEST_NOT_UPLOADED.md)。这些文件仍完整保留在制作目录 `/workspace/films/ARI-8_millennium_school_20261125/`，也已备份到夸克网盘文件夹 **「ARI-8_millennium_school_20261125」**（[分享链接](REDACTED)，提取码 REDACTED，私密链接）。没有删除、也没有移动原文件。
 
 ## 项目目标
 
@@ -31,7 +33,7 @@
 
 色彩管理用 AgX。阳光与曝光在红相时不变，红色来自窗外布的滤光，不靠改灯光做调色。
 
-## 当前状态（R12N，截至 2026-11-26 北京时间）
+## 当前状态（R12N，截至 2026-11-27 北京时间）
 
 当前可重建场景以 `rebuild_architecture/lookdev_round11/build_r12.py` 为准（R12N 淡豆绿色墙裙等修改已写入该脚本）。R10 / R11 / R12 没有在本仓库保存整场景 `.blend`，需要用 Blender 4.5 执行脚本生成。
 
@@ -44,15 +46,16 @@
 | S5 标语 / 天花板 | 8.5 | 同上，S5 天花板提亮后的 1440 终版待 R12N3 |
 | S6 室外全景 | 8.5 | R12L 起室外全景已到 8.5；本副本里最新 1440 终版是 R12L 的 S6，R12N 的 S6 终版待 R12N3 |
 
-- **全片正式渲染尚未开始**，按当时实测估算大约 **66 小时**，排在《焦散》和河流全片渲染之后。
+- **全片正式渲染尚未开始**，按当时实测估算大约 **66 小时**。用户已于 2026-11-27 要求停止《焦散》泳池全尺寸重渲和河流全片渲染，这两项不再占用 Mark1 队列；但全片仍须等六个镜头的 1440 终版都通过 8.5 分门槛、并经用户明确同意后才能开始，不要自行开渲。
 - 对比图：`rebuild_architecture/previews/R12N_before_after_sheet.jpg`、`R12N_finals_contact_sheet.jpg`。
 - 更完整的改动记录见 `rebuild_architecture/lookdev_round11/PROGRESS.md`。
 
 ## 目录说明
 
 ```
+AGENTS.md                          接手入口（其他代理请先读这个）
 README.md                          本文件
-MANIFEST_NOT_UPLOADED.md           因 LFS 配额未推送的文件清单
+MANIFEST_NOT_UPLOADED.md           按「只要最新」未推送、仅在原目录与夸克的文件清单
 README_制作与渲染.md               早期 r5 工程的制作说明（历史）
 CURRENT_VERSION.txt                早期工程指针（已被 R12 脚本流程取代）
 build_school.py 等                 第一版建景 / 验证 / 关键帧脚本
@@ -124,9 +127,9 @@ powershell -File run_jobs12q.ps1 -Tag r12N3 -JobsFile jobs_r12N3.txt -Quality --
 
 ## 下一步
 
-1. 等《焦散》和河流的 Mark1 渲染结束后，跑 `jobs_r12N3` 完成 S3 重渲与 S4–S6 的 1440 终版核对。
+1. 《焦散》泳池全尺寸重渲和河流全片渲染均已于 2026-11-27 由用户要求停止，Mark1 队列当前不再被这两项占用。在用户明确同意后，再跑 `jobs_r12N3` 完成 S3 重渲与 S4–S6 的 1440 终版核对。未经同意不要自行开渲。
 2. 请 ted 做只读复审。
-3. 六个镜头都确认到 8.5 分后再开全片正式渲染（约 66 小时），全程要有看守，中断则从停下的帧续渲，不重头来、不杀进程。
+3. 六个镜头都确认到 8.5 分、并且用户再次明确同意后再开全片正式渲染（约 66 小时），全程要有看守，中断则从停下的帧续渲，不重头来、不杀进程。
 4. 全片完成后再合成 25 秒成片（H.264 High yuv420p BT.709，母版 ProRes 或更高），做逐帧检查。
 5. Mark1 用户目录里若有复制错位置的脚本，须等西敏寺决定后才能清理。
 

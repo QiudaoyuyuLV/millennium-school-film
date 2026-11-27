@@ -1,0 +1,745 @@
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:31:21)
+Read blend: "/workspace/films/ARI-8_millennium_school_20261125/scene/ARI8_school_FINAL_r2.blend"
+Fra:120 Mem:73.05M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous terrazzo slab
+Fra:120 Mem:73.05M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Left dark stone skirting
+Fra:120 Mem:75.06M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | End corridor wall
+Fra:120 Mem:75.06M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier
+Fra:120 Mem:75.07M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint
+Fra:120 Mem:75.07M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.001
+Fra:120 Mem:75.08M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.001
+Fra:120 Mem:75.08M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.002
+Fra:120 Mem:75.10M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.003
+Fra:120 Mem:75.11M (Peak 75.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.002
+Fra:120 Mem:75.19M (Peak 75.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.003
+Fra:120 Mem:75.17M (Peak 75.19M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.004
+Fra:120 Mem:75.23M (Peak 75.23M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.005
+Fra:120 Mem:75.21M (Peak 75.23M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.005
+Fra:120 Mem:75.23M (Peak 75.23M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.006
+Fra:120 Mem:75.24M (Peak 75.24M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.006
+Fra:120 Mem:75.24M (Peak 75.24M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.007
+Fra:120 Mem:75.25M (Peak 75.25M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.008
+Fra:120 Mem:75.26M (Peak 75.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.008
+Fra:120 Mem:75.27M (Peak 75.27M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window pier.009
+Fra:120 Mem:75.28M (Peak 75.28M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pier green paint.009
+Fra:120 Mem:75.28M (Peak 75.28M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron
+Fra:120 Mem:75.27M (Peak 75.28M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal
+Fra:120 Mem:75.28M (Peak 75.28M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.001
+Fra:120 Mem:75.29M (Peak 75.29M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.002
+Fra:120 Mem:75.31M (Peak 75.31M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion
+Fra:120 Mem:75.34M (Peak 75.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.001
+Fra:120 Mem:75.34M (Peak 75.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.002
+Fra:120 Mem:75.35M (Peak 75.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.003
+Fra:120 Mem:75.38M (Peak 75.38M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass
+Fra:120 Mem:75.37M (Peak 75.38M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch
+Fra:120 Mem:75.38M (Peak 75.38M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.001
+Fra:120 Mem:75.39M (Peak 75.39M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround
+Fra:120 Mem:75.42M (Peak 75.42M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf
+Fra:120 Mem:75.42M (Peak 75.42M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing
+Fra:120 Mem:75.44M (Peak 75.44M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider
+Fra:120 Mem:75.44M (Peak 75.44M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.001
+Fra:120 Mem:75.45M (Peak 75.45M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.002
+Fra:120 Mem:75.44M (Peak 75.45M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset
+Fra:120 Mem:75.44M (Peak 75.45M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle
+Fra:120 Mem:75.46M (Peak 75.46M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing
+Fra:120 Mem:75.47M (Peak 75.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube
+Fra:120 Mem:75.47M (Peak 75.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.001
+Fra:120 Mem:75.48M (Peak 75.48M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.001
+Fra:120 Mem:75.51M (Peak 75.51M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.001
+Fra:120 Mem:75.50M (Peak 75.51M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.001
+Fra:120 Mem:75.50M (Peak 75.51M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.003
+Fra:120 Mem:75.54M (Peak 75.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.004
+Fra:120 Mem:75.55M (Peak 75.55M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.005
+Fra:120 Mem:75.54M (Peak 75.55M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.004
+Fra:120 Mem:75.57M (Peak 75.57M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.005
+Fra:120 Mem:75.58M (Peak 75.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.006
+Fra:120 Mem:75.59M (Peak 75.59M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.007
+Fra:120 Mem:75.62M (Peak 75.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.001
+Fra:120 Mem:75.61M (Peak 75.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.002
+Fra:120 Mem:75.61M (Peak 75.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.003
+Fra:120 Mem:75.66M (Peak 75.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.001
+Fra:120 Mem:75.65M (Peak 75.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.001
+Fra:120 Mem:75.66M (Peak 75.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.001
+Fra:120 Mem:75.68M (Peak 75.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.003
+Fra:120 Mem:75.69M (Peak 75.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.004
+Fra:120 Mem:75.69M (Peak 75.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.005
+Fra:120 Mem:75.68M (Peak 75.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.001
+Fra:120 Mem:75.68M (Peak 75.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.001
+Fra:120 Mem:75.68M (Peak 75.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.002
+Fra:120 Mem:75.71M (Peak 75.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.003
+Fra:120 Mem:75.77M (Peak 75.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.002
+Fra:120 Mem:75.75M (Peak 75.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.002
+Fra:120 Mem:75.74M (Peak 75.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.002
+Fra:120 Mem:75.74M (Peak 75.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.007
+Fra:120 Mem:75.75M (Peak 75.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.008
+Fra:120 Mem:75.79M (Peak 75.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.008
+Fra:120 Mem:75.81M (Peak 75.81M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.009
+Fra:120 Mem:75.82M (Peak 75.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.010
+Fra:120 Mem:75.83M (Peak 75.83M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.011
+Fra:120 Mem:75.85M (Peak 75.85M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.002
+Fra:120 Mem:75.86M (Peak 75.86M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.004
+Fra:120 Mem:75.88M (Peak 75.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.005
+Fra:120 Mem:75.91M (Peak 75.91M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.002
+Fra:120 Mem:75.93M (Peak 75.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.002
+Fra:120 Mem:75.93M (Peak 75.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.002
+Fra:120 Mem:75.97M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.006
+Fra:120 Mem:75.95M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.007
+Fra:120 Mem:75.95M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.008
+Fra:120 Mem:75.95M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.002
+Fra:120 Mem:75.97M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.002
+Fra:120 Mem:75.95M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.002
+Fra:120 Mem:75.96M (Peak 75.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.004
+Fra:120 Mem:76.00M (Peak 76.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.005
+Fra:120 Mem:76.03M (Peak 76.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.003
+Fra:120 Mem:76.02M (Peak 76.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.003
+Fra:120 Mem:76.03M (Peak 76.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.003
+Fra:120 Mem:76.02M (Peak 76.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.009
+Fra:120 Mem:76.02M (Peak 76.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.012
+Fra:120 Mem:76.12M (Peak 76.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.013
+Fra:120 Mem:76.13M (Peak 76.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.014
+Fra:120 Mem:76.15M (Peak 76.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.015
+Fra:120 Mem:76.15M (Peak 76.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.003
+Fra:120 Mem:76.16M (Peak 76.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.006
+Fra:120 Mem:76.16M (Peak 76.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.007
+Fra:120 Mem:76.18M (Peak 76.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.003
+Fra:120 Mem:76.19M (Peak 76.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.003
+Fra:120 Mem:76.21M (Peak 76.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.003
+Fra:120 Mem:76.21M (Peak 76.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.009
+Fra:120 Mem:76.23M (Peak 76.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.010
+Fra:120 Mem:76.22M (Peak 76.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.011
+Fra:120 Mem:76.22M (Peak 76.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.003
+Fra:120 Mem:76.23M (Peak 76.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.003
+Fra:120 Mem:76.22M (Peak 76.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.006
+Fra:120 Mem:76.26M (Peak 76.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.007
+Fra:120 Mem:76.28M (Peak 76.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.004
+Fra:120 Mem:76.28M (Peak 76.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.004
+Fra:120 Mem:76.29M (Peak 76.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.004
+Fra:120 Mem:76.30M (Peak 76.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.012
+Fra:120 Mem:76.31M (Peak 76.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.014
+Fra:120 Mem:76.29M (Peak 76.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.016
+Fra:120 Mem:76.33M (Peak 76.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.017
+Fra:120 Mem:76.33M (Peak 76.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.018
+Fra:120 Mem:76.35M (Peak 76.35M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.019
+Fra:120 Mem:76.36M (Peak 76.36M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.004
+Fra:120 Mem:76.39M (Peak 76.39M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.008
+Fra:120 Mem:76.38M (Peak 76.39M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.009
+Fra:120 Mem:76.39M (Peak 76.39M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.004
+Fra:120 Mem:76.40M (Peak 76.40M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.004
+Fra:120 Mem:76.46M (Peak 76.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.012
+Fra:120 Mem:76.44M (Peak 76.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.013
+Fra:120 Mem:76.44M (Peak 76.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.014
+Fra:120 Mem:76.44M (Peak 76.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.004
+Fra:120 Mem:76.46M (Peak 76.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.004
+Fra:120 Mem:76.48M (Peak 76.48M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.004
+Fra:120 Mem:76.48M (Peak 76.48M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.008
+Fra:120 Mem:76.49M (Peak 76.49M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.009
+Fra:120 Mem:76.53M (Peak 76.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.005
+Fra:120 Mem:76.51M (Peak 76.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.005
+Fra:120 Mem:76.52M (Peak 76.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.005
+Fra:120 Mem:76.51M (Peak 76.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.015
+Fra:120 Mem:76.53M (Peak 76.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.016
+Fra:120 Mem:76.55M (Peak 76.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.017
+Fra:120 Mem:76.59M (Peak 76.59M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.020
+Fra:120 Mem:76.60M (Peak 76.60M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.021
+Fra:120 Mem:76.62M (Peak 76.62M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.022
+Fra:120 Mem:76.61M (Peak 76.62M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.023
+Fra:120 Mem:76.66M (Peak 76.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.005
+Fra:120 Mem:76.65M (Peak 76.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.010
+Fra:120 Mem:76.66M (Peak 76.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.011
+Fra:120 Mem:76.66M (Peak 76.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.005
+Fra:120 Mem:76.68M (Peak 76.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.005
+Fra:120 Mem:76.70M (Peak 76.70M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.005
+Fra:120 Mem:76.73M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.015
+Fra:120 Mem:76.72M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.016
+Fra:120 Mem:76.72M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.005
+Fra:120 Mem:76.72M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.005
+Fra:120 Mem:76.73M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.010
+Fra:120 Mem:76.73M (Peak 76.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.011
+Fra:120 Mem:76.79M (Peak 76.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.006
+Fra:120 Mem:76.77M (Peak 76.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.006
+Fra:120 Mem:76.77M (Peak 76.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.019
+Fra:120 Mem:76.78M (Peak 76.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.020
+Fra:120 Mem:76.78M (Peak 76.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.024
+Fra:120 Mem:76.80M (Peak 76.80M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.026
+Fra:120 Mem:76.88M (Peak 76.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.027
+Fra:120 Mem:76.88M (Peak 76.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.006
+Fra:120 Mem:76.89M (Peak 76.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.012
+Fra:120 Mem:76.87M (Peak 76.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.013
+Fra:120 Mem:76.89M (Peak 76.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.006
+Fra:120 Mem:76.94M (Peak 76.94M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.006
+Fra:120 Mem:76.97M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.018
+Fra:120 Mem:76.96M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.019
+Fra:120 Mem:76.96M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.020
+Fra:120 Mem:76.94M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.006
+Fra:120 Mem:76.94M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.006
+Fra:120 Mem:76.95M (Peak 76.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.012
+Fra:120 Mem:77.01M (Peak 77.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.013
+Fra:120 Mem:77.03M (Peak 77.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.007
+Fra:120 Mem:77.02M (Peak 77.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window head.007
+Fra:120 Mem:77.03M (Peak 77.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.007
+Fra:120 Mem:77.02M (Peak 77.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.023
+Fra:120 Mem:77.03M (Peak 77.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.028
+Fra:120 Mem:77.13M (Peak 77.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.029
+Fra:120 Mem:77.12M (Peak 77.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.030
+Fra:120 Mem:77.13M (Peak 77.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.031
+Fra:120 Mem:77.12M (Peak 77.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.007
+Fra:120 Mem:77.15M (Peak 77.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.014
+Fra:120 Mem:77.15M (Peak 77.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.015
+Fra:120 Mem:77.18M (Peak 77.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.007
+Fra:120 Mem:77.19M (Peak 77.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.007
+Fra:120 Mem:77.22M (Peak 77.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.021
+Fra:120 Mem:77.23M (Peak 77.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.022
+Fra:120 Mem:77.22M (Peak 77.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.023
+Fra:120 Mem:77.22M (Peak 77.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.007
+Fra:120 Mem:77.23M (Peak 77.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door handle.007
+Fra:120 Mem:77.23M (Peak 77.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.007
+Fra:120 Mem:77.24M (Peak 77.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.014
+Fra:120 Mem:77.27M (Peak 77.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.015
+Fra:120 Mem:77.28M (Peak 77.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window apron.008
+Fra:120 Mem:77.27M (Peak 77.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Deep worn window sill.008
+Fra:120 Mem:77.30M (Peak 77.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.024
+Fra:120 Mem:77.31M (Peak 77.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.025
+Fra:120 Mem:77.31M (Peak 77.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window horizontal.026
+Fra:120 Mem:77.33M (Peak 77.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.032
+Fra:120 Mem:77.37M (Peak 77.37M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.033
+Fra:120 Mem:77.40M (Peak 77.40M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.034
+Fra:120 Mem:77.39M (Peak 77.40M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Steel window mullion.035
+Fra:120 Mem:77.40M (Peak 77.40M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Old window glass.008
+Fra:120 Mem:77.42M (Peak 77.42M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.016
+Fra:120 Mem:77.41M (Peak 77.42M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Window latch.017
+Fra:120 Mem:77.45M (Peak 77.45M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door timber surround.008
+Fra:120 Mem:77.46M (Peak 77.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door painted leaf.008
+Fra:120 Mem:77.46M (Peak 77.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door dark upper glazing.008
+Fra:120 Mem:77.50M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.024
+Fra:120 Mem:77.49M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.025
+Fra:120 Mem:77.48M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door glass divider.026
+Fra:120 Mem:77.49M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Door lower inset.008
+Fra:120 Mem:77.48M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fluorescent housing.008
+Fra:120 Mem:77.49M (Peak 77.50M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Unlit old fluorescent tube.016
+Fra:120 Mem:77.52M (Peak 77.52M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom plaque
+Fra:120 Mem:77.60M (Peak 77.60M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dry courtyard paving
+Fra:120 Mem:77.60M (Peak 77.60M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints
+Fra:120 Mem:77.62M (Peak 77.62M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.001
+Fra:120 Mem:77.63M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.002
+Fra:120 Mem:77.62M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.004
+Fra:120 Mem:77.62M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.005
+Fra:120 Mem:77.62M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.006
+Fra:120 Mem:77.63M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.007
+Fra:120 Mem:77.63M (Peak 77.63M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.008
+Fra:120 Mem:77.64M (Peak 77.64M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.009
+Fra:120 Mem:77.65M (Peak 77.65M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.010
+Fra:120 Mem:77.65M (Peak 77.65M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.011
+Fra:120 Mem:77.66M (Peak 77.66M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.012
+Fra:120 Mem:77.69M (Peak 77.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.013
+Fra:120 Mem:77.69M (Peak 77.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.014
+Fra:120 Mem:77.69M (Peak 77.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Paving expansion joints.015
+Fra:120 Mem:77.69M (Peak 77.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite teaching building
+Fra:120 Mem:77.69M (Peak 77.69M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Concrete horizontal floor band.002
+Fra:120 Mem:77.73M (Peak 77.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Concrete horizontal floor band.003
+Fra:120 Mem:77.73M (Peak 77.73M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Concrete horizontal floor band.004
+Fra:120 Mem:77.75M (Peak 77.75M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window
+Fra:120 Mem:77.77M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames
+Fra:120 Mem:77.75M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.001
+Fra:120 Mem:77.75M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.002
+Fra:120 Mem:77.75M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.001
+Fra:120 Mem:77.75M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.003
+Fra:120 Mem:77.76M (Peak 77.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.001
+Fra:120 Mem:77.80M (Peak 77.80M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.002
+Fra:120 Mem:77.79M (Peak 77.80M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.006
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.007
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.008
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.002
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.003
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.009
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.011
+Fra:120 Mem:77.80M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.004
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.012
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.013
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.004
+Fra:120 Mem:77.81M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.015
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | One constant white summer sun
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.018
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.020
+Fra:120 Mem:77.82M (Peak 77.82M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.019
+Fra:120 Mem:77.83M (Peak 77.83M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.020
+Fra:120 Mem:77.83M (Peak 77.83M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.006
+Fra:120 Mem:77.83M (Peak 77.83M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.019
+Fra:120 Mem:77.83M (Peak 77.83M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.022
+Fra:120 Mem:77.84M (Peak 77.84M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.023
+Fra:120 Mem:77.84M (Peak 77.84M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.018
+Fra:120 Mem:77.84M (Peak 77.84M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.007
+Fra:120 Mem:77.85M (Peak 77.85M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.017
+Fra:120 Mem:77.85M (Peak 77.85M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.008
+Fra:120 Mem:77.85M (Peak 77.85M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.024
+Fra:120 Mem:77.86M (Peak 77.86M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.016
+Fra:120 Mem:77.86M (Peak 77.86M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.026
+Fra:120 Mem:77.86M (Peak 77.86M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.008
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.015
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.027
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.028
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.029
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.009
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.010
+Fra:120 Mem:77.87M (Peak 77.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.030
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.032
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.011
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.033
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.034
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.036
+Fra:120 Mem:77.88M (Peak 77.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.037
+Fra:120 Mem:77.89M (Peak 77.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.038
+Fra:120 Mem:77.89M (Peak 77.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.012
+Fra:120 Mem:77.90M (Peak 77.90M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.013
+Fra:120 Mem:77.90M (Peak 77.90M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.014
+Fra:120 Mem:77.90M (Peak 77.90M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.042
+Fra:120 Mem:77.91M (Peak 77.91M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tree trunk.002
+Fra:120 Mem:77.91M (Peak 77.91M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.043
+Fra:120 Mem:77.91M (Peak 77.91M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.044
+Fra:120 Mem:77.92M (Peak 77.92M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.013
+Fra:120 Mem:77.92M (Peak 77.92M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.014
+Fra:120 Mem:77.92M (Peak 77.92M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.015
+Fra:120 Mem:77.93M (Peak 77.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.012
+Fra:120 Mem:77.93M (Peak 77.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.045
+Fra:120 Mem:77.93M (Peak 77.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.046
+Fra:120 Mem:77.94M (Peak 77.94M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.011
+Fra:120 Mem:77.94M (Peak 77.94M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.015
+Fra:120 Mem:77.94M (Peak 77.94M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.048
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.049
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.050
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.016
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.017
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.051
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.052
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.053
+Fra:120 Mem:77.95M (Peak 77.95M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.017
+Fra:120 Mem:77.96M (Peak 77.96M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.054
+Fra:120 Mem:77.96M (Peak 77.96M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.055
+Fra:120 Mem:77.96M (Peak 77.96M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.018
+Fra:120 Mem:77.97M (Peak 77.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.009
+Fra:120 Mem:77.97M (Peak 77.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.057
+Fra:120 Mem:77.97M (Peak 77.97M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.058
+Fra:120 Mem:77.98M (Peak 77.98M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.059
+Fra:120 Mem:77.98M (Peak 77.98M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.008
+Fra:120 Mem:77.98M (Peak 77.98M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.020
+Fra:120 Mem:77.99M (Peak 77.99M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.007
+Fra:120 Mem:77.99M (Peak 77.99M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.061
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.062
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.021
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.063
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.064
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.065
+Fra:120 Mem:78.00M (Peak 78.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.021
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.066
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.068
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.022
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.023
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.069
+Fra:120 Mem:78.01M (Peak 78.01M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.070
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.071
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.023
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.024
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.072
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.073
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.074
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.024
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.025
+Fra:120 Mem:78.02M (Peak 78.02M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.075
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.076
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.077
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.025
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.026
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.078
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.079
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.080
+Fra:120 Mem:78.03M (Peak 78.03M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.027
+Fra:120 Mem:78.04M (Peak 78.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.082
+Fra:120 Mem:78.04M (Peak 78.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.027
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.028
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.084
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.085
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.005
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.028
+Fra:120 Mem:78.05M (Peak 78.05M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.029
+Fra:120 Mem:78.06M (Peak 78.06M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.088
+Fra:120 Mem:78.06M (Peak 78.06M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.089
+Fra:120 Mem:78.06M (Peak 78.06M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.029
+Fra:120 Mem:78.06M (Peak 78.06M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.030
+Fra:120 Mem:78.06M (Peak 78.06M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.090
+Fra:120 Mem:78.07M (Peak 78.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.091
+Fra:120 Mem:78.07M (Peak 78.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.092
+Fra:120 Mem:78.07M (Peak 78.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.004
+Fra:120 Mem:78.07M (Peak 78.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.093
+Fra:120 Mem:78.08M (Peak 78.08M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.094
+Fra:120 Mem:78.08M (Peak 78.08M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.031
+Fra:120 Mem:78.08M (Peak 78.08M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.032
+Fra:120 Mem:78.08M (Peak 78.08M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.003
+Fra:120 Mem:78.09M (Peak 78.09M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.097
+Fra:120 Mem:78.09M (Peak 78.09M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.032
+Fra:120 Mem:78.09M (Peak 78.09M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.033
+Fra:120 Mem:78.09M (Peak 78.09M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.002
+Fra:120 Mem:78.10M (Peak 78.10M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.100
+Fra:120 Mem:78.10M (Peak 78.10M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sparse plane-tree canopy.001
+Fra:120 Mem:78.10M (Peak 78.10M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.033
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.034
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.102
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.103
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.034
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.035
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.105
+Fra:120 Mem:78.11M (Peak 78.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.107
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.035
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.036
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.108
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.109
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.110
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.036
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.111
+Fra:120 Mem:78.12M (Peak 78.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.112
+Fra:120 Mem:78.13M (Peak 78.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.113
+Fra:120 Mem:78.13M (Peak 78.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.038
+Fra:120 Mem:78.13M (Peak 78.13M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.115
+Fra:120 Mem:78.14M (Peak 78.14M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.116
+Fra:120 Mem:78.14M (Peak 78.14M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.039
+Fra:120 Mem:78.14M (Peak 78.14M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.117
+Fra:120 Mem:78.14M (Peak 78.14M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.118
+Fra:120 Mem:78.15M (Peak 78.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.039
+Fra:120 Mem:78.15M (Peak 78.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tree trunk
+Fra:120 Mem:78.15M (Peak 78.15M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.120
+Fra:120 Mem:78.16M (Peak 78.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.121
+Fra:120 Mem:78.16M (Peak 78.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.020
+Fra:120 Mem:78.16M (Peak 78.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.041
+Fra:120 Mem:78.16M (Peak 78.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.123
+Fra:120 Mem:78.16M (Peak 78.16M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.019
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.124
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.125
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.041
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.126
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.127
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.018
+Fra:120 Mem:78.17M (Peak 78.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.128
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.043
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.017
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.131
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.044
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.132
+Fra:120 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.134
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.044
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.045
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.136
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.045
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.016
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.046
+Fra:120 Mem:78.19M (Peak 78.19M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.138
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.139
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.140
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.046
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.047
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.015
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.143
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.047
+Fra:120 Mem:78.20M (Peak 78.20M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.014
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.048
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.144
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.145
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.048
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.049
+Fra:120 Mem:78.21M (Peak 78.21M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.147
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.148
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.149
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.050
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.012
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.150
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.151
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.152
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.051
+Fra:120 Mem:78.22M (Peak 78.22M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.153
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.154
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.155
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.051
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.052
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.156
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.011
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.157
+Fra:120 Mem:78.23M (Peak 78.23M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.158
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.010
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.053
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.160
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.161
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.053
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.054
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.162
+Fra:120 Mem:78.24M (Peak 78.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.164
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.054
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.055
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.165
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.166
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.167
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.055
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.056
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.168
+Fra:120 Mem:78.25M (Peak 78.25M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.008
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.169
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.170
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.056
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.057
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.172
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.173
+Fra:120 Mem:78.26M (Peak 78.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.057
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.058
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.174
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.175
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.176
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.058
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.177
+Fra:120 Mem:78.27M (Peak 78.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.178
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.059
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.005
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.180
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.004
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.181
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.182
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.061
+Fra:120 Mem:78.28M (Peak 78.28M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.183
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.184
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.185
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.062
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.186
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.187
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.003
+Fra:120 Mem:78.29M (Peak 78.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.062
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.002
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.063
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.189
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.190
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.063
+Fra:120 Mem:78.30M (Peak 78.30M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows.001
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.192
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.193
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing dark windows
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.064
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.065
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Return teaching block
+Fra:120 Mem:78.31M (Peak 78.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.196
+Fra:120 Mem:78.32M (Peak 78.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.197
+Fra:120 Mem:78.32M (Peak 78.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.065
+Fra:120 Mem:78.32M (Peak 78.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.200
+Fra:120 Mem:78.32M (Peak 78.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.066
+Fra:120 Mem:78.32M (Peak 78.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Classroom shadow window.067
+Fra:120 Mem:78.33M (Peak 78.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.201
+Fra:120 Mem:78.33M (Peak 78.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite steel frames.203
+Fra:120 Mem:78.33M (Peak 78.33M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Opposite transom.067
+Fra:120 Mem:78.34M (Peak 78.34M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:120 Mem:78.34M (Peak 78.34M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading surpass.png
+Fra:120 Mem:78.34M (Peak 78.34M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading study.png
+Fra:120 Mem:103.35M (Peak 127.38M) | Time:00:00.08 | Mem:25.00M, Peak:25.00M | Scene, ViewLayer | Waiting for render to start
+Fra:120 Mem:103.35M (Peak 127.38M) | Time:00:00.08 | Mem:25.00M, Peak:25.00M | Scene, ViewLayer | Updating Scene
+Fra:120 Mem:103.35M (Peak 127.38M) | Time:00:00.08 | Mem:25.00M, Peak:25.00M | Scene, ViewLayer | Updating Shaders
+Fra:120 Mem:103.35M (Peak 127.38M) | Time:00:00.08 | Mem:25.00M, Peak:25.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Procedurals
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Background
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Camera
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Objects
+Fra:120 Mem:103.47M (Peak 127.38M) | Time:00:00.08 | Mem:25.03M, Peak:25.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:120 Mem:103.62M (Peak 127.38M) | Time:00:00.08 | Mem:25.18M, Peak:25.18M | Scene, ViewLayer | Updating Particle Systems
+Fra:120 Mem:103.62M (Peak 127.38M) | Time:00:00.08 | Mem:25.18M, Peak:25.18M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:120 Mem:103.62M (Peak 127.38M) | Time:00:00.08 | Mem:25.18M, Peak:25.18M | Scene, ViewLayer | Updating Meshes
+Fra:120 Mem:103.62M (Peak 127.38M) | Time:00:00.08 | Mem:25.18M, Peak:25.18M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:120 Mem:103.62M (Peak 127.38M) | Time:00:00.09 | Mem:25.18M, Peak:25.18M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:120 Mem:104.28M (Peak 127.38M) | Time:00:00.09 | Mem:25.22M, Peak:25.22M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:120 Mem:104.20M (Peak 127.38M) | Time:00:00.09 | Mem:25.76M, Peak:25.76M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:120 Mem:104.21M (Peak 127.38M) | Time:00:00.09 | Mem:25.76M, Peak:25.76M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:120 Mem:104.21M (Peak 127.38M) | Time:00:00.09 | Mem:26.62M, Peak:26.62M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:120 Mem:104.21M (Peak 127.38M) | Time:00:00.09 | Mem:27.65M, Peak:28.51M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:120 Mem:104.21M (Peak 127.38M) | Time:00:00.09 | Mem:27.65M, Peak:28.51M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:120 Mem:105.66M (Peak 127.38M) | Time:00:00.09 | Mem:27.65M, Peak:28.51M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:120 Mem:105.66M (Peak 127.38M) | Time:00:00.09 | Mem:29.10M, Peak:29.10M | Scene, ViewLayer | Updating Objects Flags
+Fra:120 Mem:105.66M (Peak 127.38M) | Time:00:00.09 | Mem:29.11M, Peak:29.11M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:120 Mem:105.67M (Peak 127.38M) | Time:00:00.09 | Mem:29.11M, Peak:29.11M | Scene, ViewLayer | Updating Images
+Fra:120 Mem:105.67M (Peak 127.38M) | Time:00:00.09 | Mem:29.11M, Peak:29.11M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:120 Mem:106.67M (Peak 127.38M) | Time:00:00.14 | Mem:30.11M, Peak:30.11M | Scene, ViewLayer | Updating Camera Volume
+Fra:120 Mem:106.67M (Peak 127.38M) | Time:00:00.14 | Mem:30.11M, Peak:30.11M | Scene, ViewLayer | Updating Lookup Tables
+Fra:120 Mem:106.67M (Peak 127.38M) | Time:00:00.14 | Mem:30.19M, Peak:30.19M | Scene, ViewLayer | Updating Lights
+Fra:120 Mem:106.67M (Peak 127.38M) | Time:00:00.14 | Mem:30.19M, Peak:30.19M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:120 Mem:170.70M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:120 Mem:170.70M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Updating Integrator
+Fra:120 Mem:170.70M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Updating Film
+Fra:120 Mem:170.71M (Peak 458.67M) | Time:00:00.38 | Mem:94.16M, Peak:254.20M | Scene, ViewLayer | Updating Lookup Tables
+Fra:120 Mem:170.71M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Updating Baking
+Fra:120 Mem:170.71M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:120 Mem:170.72M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:120 Mem:170.72M (Peak 458.67M) | Time:00:00.38 | Mem:94.24M, Peak:254.20M | Scene, ViewLayer | Sample 0/64
+Fra:120 Mem:198.98M (Peak 458.67M) | Time:00:00.70 | Remaining:00:20.23 | Mem:122.42M, Peak:254.20M | Scene, ViewLayer | Sample 1/64
+Fra:120 Mem:198.98M (Peak 458.67M) | Time:00:09.41 | Remaining:00:09.02 | Mem:122.42M, Peak:254.20M | Scene, ViewLayer | Sample 32/64
+Fra:120 Mem:198.98M (Peak 458.67M) | Time:00:13.35 | Remaining:00:04.32 | Mem:122.42M, Peak:254.20M | Scene, ViewLayer | Sample 48/64
+Fra:120 Mem:210.85M (Peak 458.67M) | Time:00:17.57 | Mem:122.42M, Peak:254.20M | Scene, ViewLayer | Sample 64/64
+Fra:120 Mem:210.85M (Peak 458.67M) | Time:00:17.57 | Mem:122.42M, Peak:254.20M | Scene, ViewLayer | Finished
+Saved: '/workspace/films/ARI-8_millennium_school_20261125/previews/r2_f0120_720x540_64spp.png'
+Time: 00:17.66 (Saving: 00:00.09)
+
+Fra:169 Mem:200.51M (Peak 200.51M) | Time:00:00.00 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Facade slogan hero
+Fra:169 Mem:200.51M (Peak 200.51M) | Time:00:00.00 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Facade slogan surpass
+Fra:169 Mem:200.54M (Peak 200.54M) | Time:00:00.00 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red exam cloth canopy
+Fra:169 Mem:200.62M (Peak 200.62M) | Time:00:00.00 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Facade slogan hero.001
+Fra:169 Mem:200.65M (Peak 200.65M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Vertical red pennant
+Fra:169 Mem:200.68M (Peak 200.68M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.008
+Fra:169 Mem:201.11M (Peak 201.11M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Vertical red pennant.001
+Fra:169 Mem:201.11M (Peak 201.11M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.008
+Fra:169 Mem:201.40M (Peak 201.40M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Vertical red pennant.002
+Fra:169 Mem:201.44M (Peak 201.44M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.017
+Fra:169 Mem:201.50M (Peak 201.50M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Vertical red pennant.003
+Fra:169 Mem:201.59M (Peak 201.59M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.001
+Fra:169 Mem:201.84M (Peak 201.84M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter
+Fra:169 Mem:201.88M (Peak 201.88M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.016
+Fra:169 Mem:202.06M (Peak 202.06M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon
+Fra:169 Mem:202.20M (Peak 202.20M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.002
+Fra:169 Mem:202.25M (Peak 202.25M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.003
+Fra:169 Mem:202.28M (Peak 202.28M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.001
+Fra:169 Mem:202.36M (Peak 202.36M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.007
+Fra:169 Mem:202.65M (Peak 202.65M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.001
+Fra:169 Mem:202.77M (Peak 202.77M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.004
+Fra:169 Mem:202.80M (Peak 202.80M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.005
+Fra:169 Mem:202.78M (Peak 202.80M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.002
+Fra:169 Mem:202.96M (Peak 202.96M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.007
+Fra:169 Mem:203.12M (Peak 203.12M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.002
+Fra:169 Mem:203.18M (Peak 203.18M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.006
+Fra:169 Mem:203.30M (Peak 203.30M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.007
+Fra:169 Mem:203.38M (Peak 203.38M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.003
+Fra:169 Mem:203.41M (Peak 203.41M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.003
+Fra:169 Mem:203.56M (Peak 203.56M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.015
+Fra:169 Mem:203.60M (Peak 203.60M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.009
+Fra:169 Mem:203.64M (Peak 203.64M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.004
+Fra:169 Mem:203.88M (Peak 203.88M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.004
+Fra:169 Mem:203.95M (Peak 203.95M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.010
+Fra:169 Mem:203.97M (Peak 203.97M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.011
+Fra:169 Mem:204.15M (Peak 204.15M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.005
+Fra:169 Mem:204.17M (Peak 204.17M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.005
+Fra:169 Mem:204.23M (Peak 204.23M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.012
+Fra:169 Mem:204.46M (Peak 204.46M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.013
+Fra:169 Mem:204.46M (Peak 204.46M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.006
+Fra:169 Mem:204.53M (Peak 204.53M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.006
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Initializing
+Fra:169 Mem:204.93M (Peak 204.94M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Waiting for render to start
+Fra:169 Mem:204.93M (Peak 204.94M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Updating Scene
+Fra:169 Mem:204.93M (Peak 204.94M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Updating Shaders
+Fra:169 Mem:204.93M (Peak 204.94M) | Time:00:00.01 | Mem:122.42M, Peak:122.42M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:122.43M, Peak:122.43M | Scene, ViewLayer | Updating Background
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:122.43M, Peak:122.43M | Scene, ViewLayer | Updating Camera
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:122.43M, Peak:122.43M | Scene, ViewLayer | Updating Meshes Flags
+Fra:169 Mem:204.93M (Peak 204.94M) | Time:00:00.01 | Mem:120.54M, Peak:122.43M | Scene, ViewLayer | Updating Objects
+Fra:169 Mem:204.78M (Peak 204.94M) | Time:00:00.01 | Mem:120.39M, Peak:122.43M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:120.55M, Peak:122.43M | Scene, ViewLayer | Updating Particle Systems
+Fra:169 Mem:204.94M (Peak 204.94M) | Time:00:00.01 | Mem:120.55M, Peak:122.43M | Scene, ViewLayer | Updating Meshes
+Fra:169 Mem:202.91M (Peak 204.94M) | Time:00:00.01 | Mem:118.52M, Peak:122.43M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:169 Mem:202.91M (Peak 204.94M) | Time:00:00.01 | Mem:118.52M, Peak:122.43M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:169 Mem:203.88M (Peak 204.94M) | Time:00:00.01 | Mem:118.56M, Peak:122.43M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:169 Mem:203.79M (Peak 204.94M) | Time:00:00.01 | Mem:119.40M, Peak:122.43M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:169 Mem:203.80M (Peak 204.94M) | Time:00:00.01 | Mem:119.40M, Peak:122.43M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:169 Mem:203.80M (Peak 204.94M) | Time:00:00.01 | Mem:122.01M, Peak:122.43M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:169 Mem:203.80M (Peak 204.94M) | Time:00:00.01 | Mem:124.86M, Peak:127.48M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:169 Mem:203.80M (Peak 204.94M) | Time:00:00.01 | Mem:124.86M, Peak:127.48M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:124.86M, Peak:127.48M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Objects Flags
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Images
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Camera Volume
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lookup Tables
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lights
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Integrator
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Film
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lookup Tables
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Baking
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.02 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 0/64
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:00.32 | Remaining:00:19.26 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 1/64
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:08.78 | Remaining:00:08.76 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 32/64
+Fra:169 Mem:206.88M (Peak 206.88M) | Time:00:10.25 | Remaining:00:03.41 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 48/64
+Fra:169 Mem:218.75M (Peak 236.55M) | Time:00:11.69 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 64/64
+Fra:169 Mem:218.75M (Peak 236.55M) | Time:00:11.69 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Finished
+Saved: '/workspace/films/ARI-8_millennium_school_20261125/previews/r2_f0169_720x540_64spp.png'
+Time: 00:11.73 (Saving: 00:00.03)
+
+Fra:576 Mem:205.52M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Facade slogan hero
+Fra:576 Mem:205.52M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Facade slogan study
+Fra:576 Mem:205.61M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Facade slogan hero.001
+Fra:576 Mem:205.70M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Vertical red pennant
+Fra:576 Mem:205.77M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red exam cloth canopy
+Fra:576 Mem:205.90M (Peak 206.48M) | Time:00:00.00 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Vertical red pennant.003
+Fra:576 Mem:205.78M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.001
+Fra:576 Mem:205.76M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.008
+Fra:576 Mem:205.85M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter
+Fra:576 Mem:205.87M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon
+Fra:576 Mem:205.97M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.002
+Fra:576 Mem:206.09M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.001
+Fra:576 Mem:206.18M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.001
+Fra:576 Mem:206.22M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.004
+Fra:576 Mem:206.26M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.005
+Fra:576 Mem:206.15M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.002
+Fra:576 Mem:206.17M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.006
+Fra:576 Mem:206.27M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.007
+Fra:576 Mem:206.45M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.003
+Fra:576 Mem:206.45M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.003
+Fra:576 Mem:206.48M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.009
+Fra:576 Mem:206.39M (Peak 206.48M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.004
+Fra:576 Mem:206.63M (Peak 206.63M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.004
+Fra:576 Mem:206.63M (Peak 206.63M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.010
+Fra:576 Mem:206.72M (Peak 206.72M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.017
+Fra:576 Mem:206.65M (Peak 206.72M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.011
+Fra:576 Mem:206.65M (Peak 206.72M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.005
+Fra:576 Mem:206.68M (Peak 206.72M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.005
+Fra:576 Mem:206.78M (Peak 206.78M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.012
+Fra:576 Mem:206.80M (Peak 206.80M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.013
+Fra:576 Mem:206.81M (Peak 206.81M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.006
+Fra:576 Mem:206.93M (Peak 206.93M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.006
+Fra:576 Mem:206.92M (Peak 206.93M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.014
+Fra:576 Mem:206.85M (Peak 206.93M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.016
+Fra:576 Mem:206.85M (Peak 206.93M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Near red cloth jamb.015
+Fra:576 Mem:206.92M (Peak 206.93M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Red cloth upper window filter.007
+Fra:576 Mem:206.95M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Synchronizing object | Loose lower red ribbon.007
+Fra:576 Mem:206.89M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Initializing
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Waiting for render to start
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Scene
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Shaders
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Background
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Camera
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Meshes Flags
+Fra:576 Mem:206.87M (Peak 206.95M) | Time:00:00.01 | Mem:122.48M, Peak:127.95M | Scene, ViewLayer | Updating Objects
+Fra:576 Mem:206.87M (Peak 206.95M) | Time:00:00.01 | Mem:122.48M, Peak:127.95M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:576 Mem:206.87M (Peak 206.95M) | Time:00:00.01 | Mem:122.48M, Peak:127.95M | Scene, ViewLayer | Updating Particle Systems
+Fra:576 Mem:206.87M (Peak 206.95M) | Time:00:00.01 | Mem:122.48M, Peak:127.95M | Scene, ViewLayer | Updating Meshes
+Fra:576 Mem:202.91M (Peak 206.95M) | Time:00:00.01 | Mem:118.52M, Peak:127.95M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:576 Mem:202.91M (Peak 206.95M) | Time:00:00.01 | Mem:118.52M, Peak:127.95M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:576 Mem:203.88M (Peak 206.95M) | Time:00:00.01 | Mem:118.57M, Peak:127.95M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:576 Mem:203.79M (Peak 206.95M) | Time:00:00.01 | Mem:119.40M, Peak:127.95M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:576 Mem:203.80M (Peak 206.95M) | Time:00:00.01 | Mem:119.40M, Peak:127.95M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:576 Mem:203.80M (Peak 206.95M) | Time:00:00.01 | Mem:122.02M, Peak:127.95M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:576 Mem:203.80M (Peak 206.95M) | Time:00:00.01 | Mem:124.87M, Peak:127.95M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:576 Mem:203.80M (Peak 206.95M) | Time:00:00.01 | Mem:124.87M, Peak:127.95M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:124.87M, Peak:127.95M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Objects Flags
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Images
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Camera Volume
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lookup Tables
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lights
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Integrator
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Film
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Lookup Tables
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Baking
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.01 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 0/64
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:00.28 | Remaining:00:16.98 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 1/64
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:08.24 | Remaining:00:08.22 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 32/64
+Fra:576 Mem:206.88M (Peak 206.95M) | Time:00:09.78 | Remaining:00:03.25 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 48/64
+Fra:576 Mem:218.75M (Peak 236.55M) | Time:00:11.71 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Sample 64/64
+Fra:576 Mem:218.75M (Peak 236.55M) | Time:00:11.71 | Mem:127.95M, Peak:127.95M | Scene, ViewLayer | Finished
+Saved: '/workspace/films/ARI-8_millennium_school_20261125/previews/r2_f0576_720x540_64spp.png'
+Time: 00:11.75 (Saving: 00:00.03)
+
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+
+Blender quit

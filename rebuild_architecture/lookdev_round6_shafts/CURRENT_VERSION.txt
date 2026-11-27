@@ -1,0 +1,4 @@
+D6e inspected, NOT accepted as meeting shaft+wear bar
+scene/ARI8_shafts_d6e.blend
+previews/d6e_day_1440x1080_512spp.png
+docs/03_D6e实际读图与差距.md

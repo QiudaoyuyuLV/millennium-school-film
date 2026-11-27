@@ -1,0 +1,17 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round6_shafts/scene/ARI8_shafts_d6e.blend",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round6_shafts/previews/d6e_day_1440x1080_512spp.png",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "samples": 512,
+  "adaptive_min": 192,
+  "threshold": 0.008,
+  "volume_step_rate": 0.6,
+  "denoiser": "OPENIMAGEDENOISE",
+  "elapsed_seconds": 2378.46,
+  "overrides_saved": false,
+  "animation_rendered": false,
+  "threads": 4
+}

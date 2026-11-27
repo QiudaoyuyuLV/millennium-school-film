@@ -1,0 +1,146 @@
+{
+  "created_at_shanghai": "2026-11-25 14:24:25",
+  "status": "lookdev candidate, NOT final artistic approval",
+  "all_three_render_processes_completed": true,
+  "no_animation_rendered": true,
+  "render_seconds": {
+    "day": 822.15,
+    "red": 1111.35,
+    "detail": 440.59
+  },
+  "files": [
+    {
+      "path": "scene/ARI8_life_c4.blend",
+      "bytes": 71361998,
+      "sha256": "ac5310bdb1cbad32f8a379b63fd7c96285f0a7a575d601c7a3cc9e060cf4c288"
+    },
+    {
+      "path": "build_life.py",
+      "bytes": 14538,
+      "sha256": "3a98d75ede165caff3fc30cad224f06c80543b6186b169ce5087db10fac86c71"
+    },
+    {
+      "path": "build_life_c4_source.py",
+      "bytes": 14538,
+      "sha256": "3a98d75ede165caff3fc30cad224f06c80543b6186b169ce5087db10fac86c71"
+    },
+    {
+      "path": "render_life.py",
+      "bytes": 1689,
+      "sha256": "e039a745b272536f5dedfe94b823e9446efc2910302502f7ef98e75df9379708"
+    },
+    {
+      "path": "make_life_paper.py",
+      "bytes": 1291,
+      "sha256": "04057d29bdee5bbf89e1c00cd0ff2166249475640b65af8288b381445110bf03"
+    },
+    {
+      "path": "validate_life.py",
+      "bytes": 2294,
+      "sha256": "3cee1fb1e8e24add0e018522083ba9528f25908928b9d4fa676b66e147819ddf"
+    },
+    {
+      "path": "make_review.py",
+      "bytes": 1271,
+      "sha256": "a567f68be5971870214414189073078349e5a8478b911a045467973046afbee0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3412,
+      "sha256": "2f03ea26d06c7cd63eb889c8883876b2824f38093441fbb5f96f7ff6392bf1d1"
+    },
+    {
+      "path": "CURRENT_VERSION.txt",
+      "bytes": 110,
+      "sha256": "da40c81d7d032cc99a260e00f1a02d63161d842bbf4b3575be9579a27798b241"
+    },
+    {
+      "path": "docs/C4实际读图与剩余问题.md",
+      "bytes": 4171,
+      "sha256": "40d64bf48c9d8b9c7271efd6ba2df5360897223546f60fdf5dfed4ea66cb21f0"
+    },
+    {
+      "path": "assets/FONT_NOTICE.txt",
+      "bytes": 253,
+      "sha256": "3e3555b9536a600252f3ac1622a182c5dda5aeae38734ea2427c4d8f9c87d636"
+    },
+    {
+      "path": "assets/OFL_NotoSansSC.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/NotoSansSC.ttf",
+      "bytes": 17772300,
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    },
+    {
+      "path": "assets/duty_notice.png",
+      "bytes": 47374,
+      "sha256": "ce2aaa018744e81280c3c80059192ce87a54612650243278a38ca20f7c887fa6",
+      "size": [
+        900,
+        1200
+      ]
+    },
+    {
+      "path": "assets/exercise_page.png",
+      "bytes": 25721,
+      "sha256": "b16340e651a862afe20935b76bb4c9b58844e93de7d0a23b9cadcee7657fd44b",
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "path": "logs/c4_validation.json",
+      "bytes": 177722,
+      "sha256": "9da8af1e378b7ebe7d99e29a6ddffee8e0fa2756f5d6a0c610603da0daa6dc8e"
+    },
+    {
+      "path": "previews/c4_day_1440x1080_256spp.png",
+      "bytes": 1827103,
+      "sha256": "2db73d2cba3a07a4d1962f8ac462ad8a22b273a49e5b7ae8b7aa9c5ff38dc49c",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/c4_red_1440x1080_256spp.png",
+      "bytes": 1814230,
+      "sha256": "180245f8cd91e8d4d36ae91dc6150e0c7230ef2aa3cd751887dadcdd1e7b5f54",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/c4_detail_1440x1080_256spp.png",
+      "bytes": 1539808,
+      "sha256": "6df467ab6f92d0eb7d564335881434941dd687b7f0fe08c869db89bf8519b145",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/b3_vs_c4_life_review.jpg",
+      "bytes": 671735,
+      "sha256": "f28ce8517c386facba284dc1d30e1b6479bfc88de40c75e9911b901274286607",
+      "size": [
+        1440,
+        1292
+      ]
+    },
+    {
+      "path": "previews/c4_notice_native_crop.png",
+      "bytes": 15304,
+      "sha256": "3473b83b4b3a4ec80a1cb3d1eafa336ee2f3dea5c66e94dc37785e1d5ae93eab",
+      "size": [
+        85,
+        185
+      ]
+    }
+  ]
+}

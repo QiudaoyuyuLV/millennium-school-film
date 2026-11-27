@@ -1,0 +1,118 @@
+{
+ "font": "Noto Sans SC (OFL)",
+ "cmap_missing": [],
+ "banners": [
+  {
+   "bay": 0,
+   "part": "lo",
+   "text": "提高一分，干掉千人",
+   "font_px": 240,
+   "file": "win_0_lo.png"
+  },
+  {
+   "bay": 0,
+   "part": "up",
+   "text": "只要学不死，就往死里学",
+   "font_px": 192,
+   "file": "win_0_up.png"
+  },
+  {
+   "bay": 1,
+   "part": "lo",
+   "text": "多考一分，超越千人",
+   "font_px": 240,
+   "file": "win_1_lo.png"
+  },
+  {
+   "bay": 1,
+   "part": "up",
+   "text": "拼一载春秋，搏一生无悔",
+   "font_px": 192,
+   "file": "win_1_up.png"
+  },
+  {
+   "bay": 2,
+   "part": "lo",
+   "text": "高考不拼，何时拼",
+   "font_px": 264,
+   "file": "win_2_lo.png"
+  },
+  {
+   "bay": 2,
+   "part": "up",
+   "text": "今天多流汗，明天少流泪",
+   "font_px": 192,
+   "file": "win_2_up.png"
+  },
+  {
+   "bay": 3,
+   "part": "lo",
+   "text": "提高一分，干掉千人",
+   "font_px": 240,
+   "file": "win_3_lo.png"
+  },
+  {
+   "bay": 3,
+   "part": "up",
+   "text": "只要学不死，就往死里学",
+   "font_px": 192,
+   "file": "win_3_up.png"
+  },
+  {
+   "bay": 4,
+   "part": "lo",
+   "text": "多考一分，超越千人",
+   "font_px": 240,
+   "file": "win_4_lo.png"
+  },
+  {
+   "bay": 4,
+   "part": "up",
+   "text": "拼一载春秋，搏一生无悔",
+   "font_px": 192,
+   "file": "win_4_up.png"
+  },
+  {
+   "bay": 5,
+   "part": "lo",
+   "text": "高考不拼，何时拼",
+   "font_px": 264,
+   "file": "win_5_lo.png"
+  },
+  {
+   "bay": 5,
+   "part": "up",
+   "text": "提高一分，干掉千人",
+   "font_px": 240,
+   "file": "win_5_up.png"
+  },
+  {
+   "bay": 6,
+   "part": "lo",
+   "text": "只要学不死，就往死里学",
+   "font_px": 192,
+   "file": "win_6_lo.png"
+  },
+  {
+   "bay": 6,
+   "part": "up",
+   "text": "多考一分，超越千人",
+   "font_px": 240,
+   "file": "win_6_up.png"
+  },
+  {
+   "bay": 7,
+   "part": "lo",
+   "text": "拼一载春秋，搏一生无悔",
+   "font_px": 192,
+   "file": "win_7_lo.png"
+  },
+  {
+   "bay": 7,
+   "part": "up",
+   "text": "高考不拼，何时拼",
+   "font_px": 264,
+   "file": "win_7_up.png"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS final-preset / packed-PBR / one-frame cloth-state checks",
+  "not_visual_certification": true,
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/scene/ARI8_architecture_a4.blend",
+  "final": [
+    1440,
+    1080,
+    24,
+    600,
+    1024,
+    256,
+    0.003
+  ],
+  "ray_hits": {
+    "return_block_window_depth": [
+      {
+        "object": "Far classroom pane.010",
+        "point": [
+          12.5,
+          20.217,
+          1.84
+        ]
+      },
+      {
+        "object": "Far room shadow back wall.003",
+        "point": [
+          12.5,
+          23.96,
+          1.84
+        ]
+      },
+      {
+        "object": "Far room shadow back wall.003",
+        "point": [
+          12.5,
+          24.08,
+          1.84
+        ]
+      }
+    ],
+    "side_block_window_depth": [
+      {
+        "object": "Side deep glass.004",
+        "point": [
+          20.597,
+          3.15,
+          5.1
+        ]
+      },
+      {
+        "object": "Side room back wall.004",
+        "point": [
+          23.92,
+          3.15,
+          5.1
+        ]
+      },
+      {
+        "object": "Side room back wall.004",
+        "point": [
+          24.08,
+          3.15,
+          5.1
+        ]
+      }
+    ]
+  },
+  "phase": {
+    "168": {
+      "canopy_hidden": true,
+      "sun_energy": 3.299999952316284,
+      "exposure": 0.3499999940395355
+    },
+    "169": {
+      "canopy_hidden": false,
+      "sun_energy": 3.299999952316284,
+      "exposure": 0.3499999940395355
+    }
+  },
+  "camera": "static 1.65m eye height; new 25s camera path NOT rebuilt",
+  "rendered_animation": false
+}

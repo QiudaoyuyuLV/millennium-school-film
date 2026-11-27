@@ -1,0 +1,89 @@
+{
+  "created_at_shanghai": "2026-11-25 17:33:59",
+  "status": "inspected; shafts improved but wear fails the bar; not artistic approval",
+  "elapsed_seconds": 2378.46,
+  "killed_or_restarted": false,
+  "files": [
+    {
+      "path": "scene/ARI8_shafts_d6e.blend",
+      "bytes": 86017626,
+      "sha256": "775ee83b747194ed4c521fca5eddeecb09162e1ce0fc3c9a3ae5e4e0a472a477"
+    },
+    {
+      "path": "build_shafts_d6e_source.py",
+      "bytes": 10727,
+      "sha256": "3a0de9a5de211cd9ad71d2eeef61a3d9efd5b0bf074080bb2796c10b5bba06f1"
+    },
+    {
+      "path": "render_shafts.py",
+      "bytes": 1467,
+      "sha256": "f13e22a95355b821ca129f4a976e39c17feb1a6a860c537cc9045c9f310dfb5d"
+    },
+    {
+      "path": "validate_shafts.py",
+      "bytes": 1917,
+      "sha256": "1c6e53b9f35056903513f463c42fd52adc2675e4f89fa371aaffddbb2cb2585f"
+    },
+    {
+      "path": "make_review.py",
+      "bytes": 1475,
+      "sha256": "1192ca6943acf2759a611fd72db7c2b9a693d915078884cf436645ef24827225"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1723,
+      "sha256": "9068a911b4a97124ec35192c9696e55e5266e064540abf36d5155753a8df305e"
+    },
+    {
+      "path": "docs/03_D6e实际读图与差距.md",
+      "bytes": 1942,
+      "sha256": "0d0a0f69ce4cc0b5199d2fc6e837a60004341fd519e840e56892f90e59222c98"
+    },
+    {
+      "path": "logs/d6e_validation.json",
+      "bytes": 1164,
+      "sha256": "01fc25eec589601ed59c031fa907e571e8264aa6018bc213f8063124df1b5cbb"
+    },
+    {
+      "path": "logs/d6e_day_render.json",
+      "bytes": 551,
+      "sha256": "239d90e32eab2eeaae026f0a718429fe8a9f1e368230c1d29c9f6e7fa3edae5c"
+    },
+    {
+      "path": "previews/d6e_day_1440x1080_512spp.png",
+      "bytes": 1642709,
+      "sha256": "77493b27321a4148c4136c21910ccaf1f9c4c45b189b0be134ff706544684591",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/d5e_vs_d6e_review.jpg",
+      "bytes": 260050,
+      "sha256": "f442e9993311e2c4db4fe550047e41a2c6014590cab527cde8971978d1b9914f",
+      "size": [
+        1440,
+        700
+      ]
+    },
+    {
+      "path": "previews/d6e_crop_shafts_native.png",
+      "bytes": 380807,
+      "sha256": "04051a26dec7d26bb04d0363f4ff1ab1cfcaa38988f4bb6ac88f8d3b16ed7d62",
+      "size": [
+        640,
+        720
+      ]
+    },
+    {
+      "path": "previews/d6e_crop_wear_wall_native.png",
+      "bytes": 411992,
+      "sha256": "d3de994eb615736b08e40bc656f7d1cc43c35bf16434edc5df82e9c086fb208c",
+      "size": [
+        540,
+        800
+      ]
+    }
+  ]
+}

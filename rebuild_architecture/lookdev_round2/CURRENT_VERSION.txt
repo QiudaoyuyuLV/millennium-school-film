@@ -1,0 +1,2 @@
+ARI8_round2_b3.blend
+静态lookdev候选，未经终审；先读 docs/B3实际读图与剩余问题.md

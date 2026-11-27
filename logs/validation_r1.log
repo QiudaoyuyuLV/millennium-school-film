@@ -1,0 +1,9 @@
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+VALIDATION {"status": "PASS", "blend": "/workspace/films/ARI-8_millennium_school_20261125/scene/ARI8_school_FINAL.blend", "final_resolution": [1440, 1080], "frame_count": 600, "fps": 24, "event": "168 clear;169 red cloth visible", "camera_eye_height_range": "1.5–1.8m checked key times", "lights": [{"name": "One constant white summer sun", "color": [1.0, 1.0, 1.0], "energy": 3.200000047683716}], "textures": "all packed", "full_animation_rendered": false}
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:31:21)
+Read blend: "/workspace/films/ARI-8_millennium_school_20261125/scene/ARI8_school_FINAL.blend"
+
+Blender quit

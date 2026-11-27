@@ -1,0 +1,34 @@
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:31:21)
+Read blend: "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend"
+Traceback (most recent call last):
+  File "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round11/build_r12.py", line 1398, in <module>
+    assert not out.exists(), out
+           ^^^^^^^^^^^^^^^^
+AssertionError: /workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round11/previews/boxr12k_S1_f0060_lookdev720_64.png
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+R10_WALL_SEGMENTS left [(-7.59, -1.85), (-0.63, 4.55), (5.77, 10.95), (12.17, 17.4)] right [(-7.59, -4.73), (-4.39, -1.45), (-1.07, 1.87), (2.21, 5.15), (5.53, 8.47), (8.81, 11.75), (12.13, 15.07), (15.41, 17.4)]
+R10_CLOTH_SHADOW 2 (0.62, 0.11, 0.07)
+R10_HIDDEN_SAILS ['Weighted cross-courtyard red sail 0', 'Weighted cross-courtyard red sail 1', 'Weighted cross-courtyard red sail 2', 'Weighted cross-courtyard red sail 3']
+R10_WINDOW_OPENINGS [(-7.9, -4.7), (-4.4, -1.4), (-1.1, 1.9), (2.2, 5.2), (5.5, 8.5), (8.8, 11.8), (12.1, 15.1), (15.4, 17.52)]
+R11_WINDOW_BANNERS 64 floors 4
+R11_WINDOW_WALL_OBJECTS 1067
+R11_FINS 25 mullions [-6.69, -5.71, -3.39, -2.41, -0.09, 0.89, 3.21, 4.19, 6.51, 7.49, 9.81, 10.79, 13.11, 14.09, 16.41, 17.39]
+R12_TREE A 6745 leaf cards
+R12_TREE B 5130 leaf cards
+R11_EXT_FILL receivers 1547
+R11_COURTYARD_RAY -4 None None
+R11_COURTYARD_RAY 4.9 18.04 Side passage columns.002
+R11_COURTYARD_RAY 12 18.04 Side passage columns.004
+R12_TAPE_PANE [-5.66, -4.78, 1.07, 2.25]
+R12_TAPE_PANE2 [-2.36, -1.48, 1.07, 2.25]
+R12_LIFT D1 / metre-positioned left mineral paint maintenance 1.12
+R12_LIFT D1 / metre-positioned right mineral paint maintenance 1.12
+R12_LIFT D1 / older ceiling mineral coat 1.15
+R12_LIFT D1 / terrazzo central walking polish and edge history 1.3
+R12_LIFT Historic fine-chip terrazzo / CC0 / .65m repeat 1.3
+R12_LIFT R10 terrazzo centre path polish 1.3
+
+Blender quit

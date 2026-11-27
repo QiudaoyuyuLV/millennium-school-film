@@ -1,0 +1,4 @@
+D5e DAY volumetric lookdev candidate, NOT artistic final approval
+scene/ARI8_volume_d5e.blend
+previews/d5e_day_1440x1080_512spp.png
+docs/03_D5e实际读图与差距.md

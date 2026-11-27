@@ -1,0 +1,108 @@
+{
+  "status": "design only; no final audio generated",
+  "sample_rate": 48000,
+  "fps": 24,
+  "duration": 25,
+  "event_sample": 336000,
+  "cues": [
+    {
+      "id": "summer_campus",
+      "track": "ambience",
+      "start": 0,
+      "end": 7,
+      "description": "夏日蝉鸣、远处人声、篮球；7秒整抽空，2–4ms仅去点击",
+      "start_sample_48k": 0,
+      "end_sample_48k": 336000
+    },
+    {
+      "id": "footsteps_before",
+      "track": "foley",
+      "start": 0,
+      "end": 7.4,
+      "description": "按最终运镜重卡，7秒那一步残响连续",
+      "start_sample_48k": 0,
+      "end_sample_48k": 355200
+    },
+    {
+      "id": "footsteps_approach",
+      "track": "foley",
+      "start": 10,
+      "end": 16.3,
+      "description": "缓慢走近，停稳后不再循环",
+      "start_sample_48k": 480000,
+      "end_sample_48k": 782400
+    },
+    {
+      "id": "empty_architecture",
+      "track": "roomtone",
+      "start": 7,
+      "end": 25,
+      "description": "极轻室内空间底噪，非数字绝对静音",
+      "start_sample_48k": 336000,
+      "end_sample_48k": 1200000
+    },
+    {
+      "id": "low_air",
+      "track": "low",
+      "start": 8.2,
+      "end": 25,
+      "description": "36–54Hz及极轻120–180Hz谐波，不做惊吓",
+      "start_sample_48k": 393600,
+      "end_sample_48k": 1200000
+    },
+    {
+      "id": "cloth_1",
+      "track": "cloth",
+      "start": 9.4,
+      "end": 10.700000000000001,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 451200,
+      "end_sample_48k": 513600
+    },
+    {
+      "id": "cloth_2",
+      "track": "cloth",
+      "start": 11.7,
+      "end": 13.0,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 561600,
+      "end_sample_48k": 624000
+    },
+    {
+      "id": "cloth_3",
+      "track": "cloth",
+      "start": 13.6,
+      "end": 14.9,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 652800,
+      "end_sample_48k": 715200
+    },
+    {
+      "id": "cloth_4",
+      "track": "cloth",
+      "start": 17.8,
+      "end": 19.1,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 854400,
+      "end_sample_48k": 916800
+    },
+    {
+      "id": "cloth_5",
+      "track": "cloth",
+      "start": 20.4,
+      "end": 21.7,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 979200,
+      "end_sample_48k": 1041600
+    },
+    {
+      "id": "cloth_6",
+      "track": "cloth",
+      "start": 23.3,
+      "end": 24.6,
+      "description": "候选波峰锚点，审片后按布摆精卡",
+      "start_sample_48k": 1118400,
+      "end_sample_48k": 1180800
+    }
+  ]
+}

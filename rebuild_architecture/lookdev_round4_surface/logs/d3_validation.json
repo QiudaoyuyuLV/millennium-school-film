@@ -1,0 +1,68 @@
+{
+  "status": "PASS technical checks ONLY; not cinematic/art approval",
+  "saved_scene": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "same_camera_transform_lens_sensor_dof_as_C4": true,
+  "camera": {
+    "matrix": [
+      [
+        0.9999921917915344,
+        4.0616007026983425e-05,
+        -0.003952330909669399,
+        0.3499999940395355
+      ],
+      [
+        -0.003952539525926113,
+        0.010275893844664097,
+        -0.9999393820762634,
+        -4.650000095367432
+      ],
+      [
+        1.8442977700594554e-10,
+        0.999947190284729,
+        0.010275973938405514,
+        1.649999976158142
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 26.0,
+    "sensor": 36.0,
+    "dof": false
+  },
+  "all_images_packed": true,
+  "production": {
+    "resolution": [
+      1440,
+      1080
+    ],
+    "fps": 24,
+    "frames": 600,
+    "samples": 1024,
+    "minimum": 256,
+    "adaptive_threshold": 0.003,
+    "bit_depth": 16,
+    "motion_blur": true,
+    "shutter": 0.3499999940395355
+  },
+  "sun": [
+    {
+      "name": "Constant summer sunlight",
+      "type": "SUN",
+      "energy": 3.1500000953674316,
+      "color": [
+        1.0,
+        0.8799999952316284,
+        0.7200000286102295
+      ]
+    }
+  ],
+  "compositor_nodes": [],
+  "day_only_lookdev": true,
+  "red_state_revalidated": false,
+  "new_25_second_motion_completed": false,
+  "full_sequence_started": false
+}

@@ -1,0 +1,22 @@
+{
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round2/scene/ARI8_round2_b3.blend",
+  "new_cloth_objects": 200,
+  "final_resolution": [
+    1440,
+    1080
+  ],
+  "samples": 1024,
+  "adaptive_min": 256,
+  "threshold": 0.003,
+  "walk_camera": [
+    -0.75,
+    -3.700000047683716,
+    1.649999976158142
+  ],
+  "reveal_camera": [
+    1.25,
+    0.05000000074505806,
+    1.649999976158142
+  ],
+  "rendered_animation": false
+}

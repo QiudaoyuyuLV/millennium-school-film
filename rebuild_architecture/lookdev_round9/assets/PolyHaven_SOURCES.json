@@ -1,0 +1,19 @@
+{
+  "asset": "peeling_painted_wall",
+  "source": "https://polyhaven.com/a/peeling_painted_wall",
+  "license": "CC0 1.0",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "dimensions_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+  ],
+  "official_width_m": 1.8,
+  "files": [
+    "peeling_painted_wall_diff_2k.jpg",
+    "peeling_painted_wall_nor_gl_2k.jpg",
+    "peeling_painted_wall_rough_2k.jpg"
+  ],
+  "note": "Used as a wear/peel mask and flake albedo on dado cap and skirting. Not a scan of a Chinese school wall. Do not claim it is."
+}

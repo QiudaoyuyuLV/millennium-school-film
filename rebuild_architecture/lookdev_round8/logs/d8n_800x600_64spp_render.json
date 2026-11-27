@@ -1,0 +1,44 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "density": 0.023,
+  "aniso": 0.78,
+  "sun": 36.0,
+  "sky": 0.008,
+  "exposure": -0.5,
+  "elev": 33.0,
+  "azim": 28.0,
+  "dust_scale": 0.22,
+  "camera": [
+    0.15000000596046448,
+    -2.5999999046325684,
+    1.5499999523162842
+  ],
+  "view": [
+    0.1601044237613678,
+    0.9866435527801514,
+    -0.030019579455256462
+  ],
+  "lens": 45.0,
+  "camera_sun_angle_deg": 60.61,
+  "look": "AgX - High Contrast",
+  "world_volume_scatter": false,
+  "volume_bounces": 1,
+  "closed_end_intended": true,
+  "volume_light_link": "sun_only",
+  "volume_albedo": [
+    0.5,
+    0.475,
+    0.44
+  ],
+  "volume_spatial": "y_falloff_after_6.5m + z_band + low-freq dust",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round8/previews/d8n_800x600_64spp.png",
+  "resolution": [
+    800,
+    600
+  ],
+  "samples": 64,
+  "elapsed_seconds": 69.39,
+  "overrides_saved": false,
+  "blend_saved": false,
+  "label": "medium"
+}

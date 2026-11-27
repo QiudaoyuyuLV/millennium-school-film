@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/scene/ARI8_school_FINAL_r5.blend",
+  "final_resolution": [
+    1440,
+    1080
+  ],
+  "frame_count": 600,
+  "fps": 24,
+  "event": "168 clear;169 red cloth visible",
+  "camera_eye_height_range": "1.5–1.8m checked ALL 600 frames",
+  "lights": [
+    {
+      "name": "One constant white summer sun",
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "energy": 3.5
+    }
+  ],
+  "textures": "all packed",
+  "full_animation_rendered": false
+}

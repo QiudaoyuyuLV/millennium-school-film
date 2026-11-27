@@ -1,0 +1,55 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "density": 0.022,
+  "aniso": 0.72,
+  "sun": 36.0,
+  "sky": 0.006,
+  "exposure": -0.5,
+  "elev": 20.0,
+  "azim": 40.0,
+  "dust_scale": 0.2,
+  "camera": [
+    0.15000000596046448,
+    -5.800000190734863,
+    1.6799999475479126
+  ],
+  "view": [
+    0.3212229907512665,
+    0.9435925483703613,
+    0.08030574768781662
+  ],
+  "lens": 42.0,
+  "camera_sun_angle_deg": 34.04,
+  "look": "AgX - High Contrast",
+  "world_volume_scatter": false,
+  "volume_bounces": 1,
+  "closed_end_intended": true,
+  "volume_light_link": "sun_only",
+  "volume_albedo": [
+    0.55,
+    0.5225,
+    0.48400000000000004
+  ],
+  "volume_world_min": [
+    -1.6,
+    -8.8,
+    -0.05
+  ],
+  "volume_world_max": [
+    2.0,
+    17.2,
+    3.35
+  ],
+  "cam_inside_volume": true,
+  "wear_texture": "Poly Haven peeling_painted_wall CC0 Dimitrios Savva 1.8m",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round9/previews/d9b_480x360_32spp.png",
+  "resolution": [
+    480,
+    360
+  ],
+  "samples": 32,
+  "elapsed_seconds": 13.3,
+  "overrides_saved": false,
+  "blend_saved": false,
+  "label": "diag"
+}

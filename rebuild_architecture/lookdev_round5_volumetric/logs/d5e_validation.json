@@ -1,0 +1,53 @@
+{
+  "status": "PASS technical checks ONLY; not cinematic/art approval",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round5_volumetric/scene/ARI8_volume_d5e.blend",
+  "production": {
+    "resolution": [
+      1440,
+      1080
+    ],
+    "fps": 24,
+    "frames": 600,
+    "samples": 1024,
+    "minimum": 256,
+    "adaptive_threshold": 0.003,
+    "bit_depth": 16,
+    "motion_blur": true,
+    "volume_bounces": 1,
+    "volume_step_rate": 0.6000000238418579
+  },
+  "volume": {
+    "object": "D5 corridor air volume / principled, not world fog",
+    "hide_render": false,
+    "world_volume": false,
+    "compositor_nodes": [],
+    "surface_shader_on_volume": false
+  },
+  "camera": {
+    "name": "POV WALK refined / same for day and red",
+    "location": [
+      0.6800000071525574,
+      -2.200000047683716,
+      1.5499999523162842
+    ],
+    "lens": 45.0,
+    "eye_height": 1.5499999523162842,
+    "dof": false,
+    "same_as_D3": false
+  },
+  "sun": [
+    {
+      "name": "Constant summer sunlight",
+      "energy": 13.0,
+      "color": [
+        1.0,
+        0.8700000047683716,
+        0.699999988079071
+      ]
+    }
+  ],
+  "exposure": -0.25,
+  "all_images_packed": true,
+  "full_sequence_started": false,
+  "red_version_rendered": false
+}

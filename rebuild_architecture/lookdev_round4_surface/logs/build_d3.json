@@ -1,0 +1,14 @@
+{
+  "input": "C4",
+  "output": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "camera_unchanged_from_C4": true,
+  "sun_direction": [
+    0.8196312189102173,
+    -0.41981109976768494,
+    0.38982459902763367
+  ],
+  "world_strength": 0.55,
+  "exposure": 0.2,
+  "full_sequence_started": false,
+  "threads_budget": 2
+}

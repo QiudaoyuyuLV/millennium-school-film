@@ -1,0 +1,66 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "shot": "S4",
+  "shot_range": [
+    241,
+    600
+  ],
+  "density": 0.012,
+  "aniso": 0.72,
+  "sun": 9.0,
+  "sun_col": "1.0,0.80,0.58",
+  "sky": 0.3,
+  "sky_tint": "1.0,1.0,1.0",
+  "exposure": 0.0,
+  "elev": 20.0,
+  "azim": 40.0,
+  "dust_scale": 0.2,
+  "look": "AgX - Medium High Contrast",
+  "device": "CPU",
+  "no_volume": false,
+  "world_volume_scatter": false,
+  "volume_bounces": 1,
+  "volume_light_link": "sun_only",
+  "volume_albedo": [
+    0.55,
+    0.5225,
+    0.48400000000000004
+  ],
+  "volume_world_min": [
+    -1.6,
+    -8.8,
+    -0.05
+  ],
+  "volume_world_max": [
+    2.0,
+    17.2,
+    3.35
+  ],
+  "wear_texture": "Poly Haven peeling_painted_wall CC0 Dimitrios Savva 1.8m (mask), not a Chinese-school scan",
+  "frame": 300,
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round10/previews/smoke_S4_f0300_lookdev160_4.png",
+  "resolution": [
+    160,
+    120
+  ],
+  "samples": 4,
+  "min_samples": 16,
+  "adaptive_threshold": 0.009999999776482582,
+  "motion_blur": false,
+  "color_depth": "8",
+  "elapsed_seconds": 3.96,
+  "camera": [
+    0.646,
+    -1.241,
+    1.637
+  ],
+  "view": [
+    0.536,
+    0.843,
+    0.042
+  ],
+  "lens": 34.96,
+  "camera_sun_angle_deg": 24.56,
+  "red_phase": true,
+  "label": "lookdev160_4"
+}

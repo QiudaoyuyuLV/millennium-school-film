@@ -1,0 +1,6 @@
+S1 --shot S1 --frames 60 --sun 50 --elev 33 --density 0.08 --exposure -0.55
+S2 --shot S2 --frames 120 --sun 50 --elev 33 --density 0.08 --exposure -0.55
+S3 --shot S3 --frames 200 --sun 50 --elev 33 --density 0.08 --exposure -0.55
+S4 --shot S4 --frames 250 --sun 50 --elev 33 --density 0.08 --exposure -0.55
+S5 --shot S5 --frames 480 --sun 50 --elev 33 --density 0.08 --exposure -0.55
+S6 --shot S6 --frames 560 --sun 50 --elev 33 --density 0.08 --exposure -0.55

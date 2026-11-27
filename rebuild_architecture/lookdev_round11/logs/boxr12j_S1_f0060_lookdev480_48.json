@@ -1,0 +1,559 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "shot": "S1",
+  "shot_range": [
+    1,
+    96
+  ],
+  "density": 0.08,
+  "aniso": 0.65,
+  "sun": 50.0,
+  "sun_col": "1.0,0.86,0.70",
+  "sky": 0.5,
+  "sky_tint": "0.75,0.88,1.25",
+  "exposure": -0.55,
+  "elev": 33.0,
+  "azim": 50.0,
+  "dust_scale": 0.2,
+  "window_banners": [
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 0,
+      "y": [
+        -7.9,
+        -4.7
+      ],
+      "lower": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "upper": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 1,
+      "y": [
+        -4.4,
+        -1.4
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 2,
+      "y": [
+        -1.1,
+        1.9
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 3,
+      "y": [
+        2.2,
+        5.2
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u4eca\u5929\u591a\u6d41\u6c57\uff0c\u660e\u5929\u5c11\u6d41\u6cea",
+      "cloth": [
+        "lowA",
+        "upC"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 4,
+      "y": [
+        5.5,
+        8.5
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowC",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 5,
+      "y": [
+        8.8,
+        11.8
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowB",
+        "upB"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 6,
+      "y": [
+        12.1,
+        15.1
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 1,
+      "bay": 7,
+      "y": [
+        15.4,
+        17.52
+      ],
+      "lower": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "upper": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "cloth": [
+        "lowC",
+        "upC"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 2,
+      "bay": 0,
+      "y": [
+        -7.9,
+        -4.7
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u4eca\u5929\u591a\u6d41\u6c57\uff0c\u660e\u5929\u5c11\u6d41\u6cea",
+      "cloth": [
+        "lowC",
+        "upC"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 2,
+      "bay": 1,
+      "y": [
+        -4.4,
+        -1.4
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 2,
+      "bay": 2,
+      "y": [
+        -1.1,
+        1.9
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowA",
+        "upB"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 2,
+      "bay": 3,
+      "y": [
+        2.2,
+        5.2
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "cloth": [
+        "lowC",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 2,
+      "bay": 4,
+      "y": [
+        5.5,
+        8.5
+      ],
+      "lower": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "upper": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "cloth": [
+        "lowB",
+        "upC"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 2,
+      "bay": 5,
+      "y": [
+        8.8,
+        11.8
+      ],
+      "lower": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "upper": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 2,
+      "bay": 6,
+      "y": [
+        12.1,
+        15.1
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowC",
+        "upB"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 2,
+      "bay": 7,
+      "y": [
+        15.4,
+        17.52
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 3,
+      "bay": 0,
+      "y": [
+        -7.9,
+        -4.7
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 3,
+      "bay": 1,
+      "y": [
+        -4.4,
+        -1.4
+      ],
+      "lower": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "upper": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "cloth": [
+        "lowA",
+        "upC"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 3,
+      "bay": 2,
+      "y": [
+        -1.1,
+        1.9
+      ],
+      "lower": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "upper": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "cloth": [
+        "lowC",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 3,
+      "bay": 3,
+      "y": [
+        2.2,
+        5.2
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowB",
+        "upB"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 3,
+      "bay": 4,
+      "y": [
+        5.5,
+        8.5
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 3,
+      "bay": 5,
+      "y": [
+        8.8,
+        11.8
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u4eca\u5929\u591a\u6d41\u6c57\uff0c\u660e\u5929\u5c11\u6d41\u6cea",
+      "cloth": [
+        "lowC",
+        "upC"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 3,
+      "bay": 6,
+      "y": [
+        12.1,
+        15.1
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 3,
+      "bay": 7,
+      "y": [
+        15.4,
+        17.52
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowA",
+        "upB"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 4,
+      "bay": 0,
+      "y": [
+        -7.9,
+        -4.7
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowA",
+        "upB"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 4,
+      "bay": 1,
+      "y": [
+        -4.4,
+        -1.4
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowC",
+        "upA"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 4,
+      "bay": 2,
+      "y": [
+        -1.1,
+        1.9
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u4eca\u5929\u591a\u6d41\u6c57\uff0c\u660e\u5929\u5c11\u6d41\u6cea",
+      "cloth": [
+        "lowB",
+        "upC"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 4,
+      "bay": 3,
+      "y": [
+        2.2,
+        5.2
+      ],
+      "lower": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "upper": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "cloth": [
+        "lowA",
+        "upA"
+      ]
+    },
+    {
+      "layout": "lower",
+      "floor": 4,
+      "bay": 4,
+      "y": [
+        5.5,
+        8.5
+      ],
+      "lower": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "upper": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "cloth": [
+        "lowC",
+        "upB"
+      ]
+    },
+    {
+      "layout": "upper",
+      "floor": 4,
+      "bay": 5,
+      "y": [
+        8.8,
+        11.8
+      ],
+      "lower": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "upper": "\u63d0\u9ad8\u4e00\u5206\uff0c\u5e72\u6389\u5343\u4eba",
+      "cloth": [
+        "lowB",
+        "upA"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 4,
+      "bay": 6,
+      "y": [
+        12.1,
+        15.1
+      ],
+      "lower": "\u53ea\u8981\u5b66\u4e0d\u6b7b\uff0c\u5c31\u5f80\u6b7b\u91cc\u5b66",
+      "upper": "\u591a\u8003\u4e00\u5206\uff0c\u8d85\u8d8a\u5343\u4eba",
+      "cloth": [
+        "lowA",
+        "upC"
+      ]
+    },
+    {
+      "layout": "full",
+      "floor": 4,
+      "bay": 7,
+      "y": [
+        15.4,
+        17.52
+      ],
+      "lower": "\u62fc\u4e00\u8f7d\u6625\u79cb\uff0c\u640f\u4e00\u751f\u65e0\u6094",
+      "upper": "\u9ad8\u8003\u4e0d\u62fc\uff0c\u4f55\u65f6\u62fc",
+      "cloth": [
+        "lowC",
+        "upA"
+      ]
+    }
+  ],
+  "look": "AgX - Punchy",
+  "cloth_shadow": "0.62,0.11,0.07",
+  "s4_exposure_end": 0.5,
+  "device": "CPU",
+  "no_volume": false,
+  "r11": {
+    "sky_cam": 0.8,
+    "floors": 4,
+    "storey": 3.6,
+    "fin_depth": 0.45,
+    "ext_fill": 1.2
+  },
+  "world_volume_scatter": false,
+  "volume_bounces": 1,
+  "volume_light_link": "sun_only",
+  "volume_albedo": [
+    0.8,
+    0.8,
+    0.776
+  ],
+  "volume_world_min": [
+    -1.6,
+    -8.8,
+    -0.05
+  ],
+  "volume_world_max": [
+    2.0,
+    17.2,
+    3.35
+  ],
+  "wear_texture": "Poly Haven peeling_painted_wall CC0 Dimitrios Savva 1.8m (mask), not a Chinese-school scan",
+  "frame": 60,
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round11/previews/boxr12j_S1_f0060_lookdev480_48.png",
+  "resolution": [
+    480,
+    360
+  ],
+  "samples": 48,
+  "min_samples": 16,
+  "adaptive_threshold": 0.009999999776482582,
+  "persistent_data": true,
+  "motion_blur": false,
+  "color_depth": "8",
+  "elapsed_seconds": 50.98,
+  "camera": [
+    0.136,
+    -5.489,
+    1.657
+  ],
+  "view": [
+    0.02,
+    0.998,
+    -0.054
+  ],
+  "lens": 35.0,
+  "camera_sun_angle_deg": 51.48,
+  "exposure_at_frame": -0.55,
+  "red_phase": false,
+  "label": "lookdev480_48"
+}

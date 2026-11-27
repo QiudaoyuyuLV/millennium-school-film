@@ -1,0 +1,49 @@
+{
+  "status": "PASS technical checks ONLY; not cinematic/art approval",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round6_shafts/scene/ARI8_shafts_d6e.blend",
+  "production": {
+    "resolution": [
+      1440,
+      1080
+    ],
+    "fps": 24,
+    "frames": 600,
+    "samples": 1024,
+    "minimum": 256,
+    "bit_depth": 16,
+    "volume_bounces": 1,
+    "volume_step_rate": 0.6000000238418579
+  },
+  "volume": {
+    "object": "D6 corridor air volume / principled, not world fog",
+    "world_volume": false,
+    "compositor_nodes": [],
+    "surface_shader": false
+  },
+  "camera": {
+    "name": "POV WALK refined / same for day and red",
+    "location": [
+      0.2199999988079071,
+      5.0,
+      1.5299999713897705
+    ],
+    "lens": 36.0,
+    "eye_height": 1.5299999713897705,
+    "dof": false
+  },
+  "sun": [
+    {
+      "name": "Constant summer sunlight",
+      "energy": 15.0,
+      "color": [
+        1.0,
+        0.8600000143051147,
+        0.6800000071525574
+      ]
+    }
+  ],
+  "exposure": -0.3199999928474426,
+  "all_images_packed": true,
+  "full_sequence_started": false,
+  "red_version_rendered": false
+}

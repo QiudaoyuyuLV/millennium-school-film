@@ -1,0 +1,22 @@
+{
+  "changed_objects": [
+    "Side wing long cloth",
+    "Double-fold stitched banner hem.006",
+    "Double-fold stitched banner hem.007",
+    "Tensioned banner tying cord.012",
+    "Banner brass eyelet.012",
+    "Banner anchor bolt in concrete.012",
+    "Tensioned banner tying cord.013",
+    "Banner brass eyelet.013",
+    "Banner anchor bolt in concrete.013",
+    "Tensioned banner tying cord.014",
+    "Banner brass eyelet.014",
+    "Banner anchor bolt in concrete.014",
+    "Tensioned banner tying cord.015",
+    "Banner brass eyelet.015",
+    "Banner anchor bolt in concrete.015"
+  ],
+  "action": "side hero cloth moved +4m in Y; cords re-tied to side columns at Y5 and Y12",
+  "final_blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/scene/ARI8_architecture_a5.blend",
+  "rendered_animation": false
+}

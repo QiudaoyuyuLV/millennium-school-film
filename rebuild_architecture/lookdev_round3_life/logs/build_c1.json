@@ -1,0 +1,33 @@
+{
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/scene/ARI8_life_c1.blend",
+  "screen_projection_normalized": {
+    "cup": [
+      0.9198,
+      0.2741,
+      2.161
+    ],
+    "notebook": [
+      0.8455,
+      0.2908,
+      2.6217
+    ],
+    "notice": [
+      0.1837,
+      0.5259,
+      4.0316
+    ],
+    "jacket": [
+      0.0549,
+      0.3196,
+      4.8677
+    ],
+    "desk_work": [
+      0.1178,
+      0.3662,
+      5.5464
+    ]
+  },
+  "life_collection": "C1 LIFE / unchanged across the red transition",
+  "life_objects_same_in_day_red": true,
+  "rendered": false
+}

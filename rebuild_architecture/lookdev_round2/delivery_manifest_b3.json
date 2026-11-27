@@ -1,0 +1,131 @@
+{
+  "created_at_shanghai": "2026-11-25 13:46:19",
+  "status": "lookdev candidate, not final artistic approval",
+  "files": [
+    {
+      "path": "scene/ARI8_round2_b3.blend",
+      "bytes": 69091059,
+      "sha256": "ff54f8db91c4b57776e2e39a93350d91ee6a759ce3d19e6776eb3ac442836166"
+    },
+    {
+      "path": "refine_school.py",
+      "bytes": 24831,
+      "sha256": "bf9c450fb826f709e4da231ddcb205c2116ebec5a7318d60a0363cf216f5fa66"
+    },
+    {
+      "path": "refine_school_b3_source.py",
+      "bytes": 24831,
+      "sha256": "bf9c450fb826f709e4da231ddcb205c2116ebec5a7318d60a0363cf216f5fa66"
+    },
+    {
+      "path": "render_view.py",
+      "bytes": 1688,
+      "sha256": "2d83484f7617d1295405dd365eb96438a48d4261b4bda53e5d316109a4a68c83"
+    },
+    {
+      "path": "validate_round2.py",
+      "bytes": 2130,
+      "sha256": "cfe8855761703182248722a14b179c5df4ac458a8836a6ba8818d5c7fd415725"
+    },
+    {
+      "path": "make_details.py",
+      "bytes": 4118,
+      "sha256": "8ddaaa639f8636791e54fa36ff0936f6bc3f5f37d519f98b8dba2953d5551784"
+    },
+    {
+      "path": "make_comparisons.py",
+      "bytes": 1973,
+      "sha256": "03da6004fcea1b2c089b4b46adef8e383cd037d777707489790218839b7e7e10"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3236,
+      "sha256": "5e01c09f3d0e792ac2f5e5a48527b6023db653d7a7554fb7c6d343476fd6d42a"
+    },
+    {
+      "path": "CURRENT_VERSION.txt",
+      "bytes": 103,
+      "sha256": "a07f15da2aba96a1705e62bb6efc17a5618506687f19d22fa3675de8d5c44991"
+    },
+    {
+      "path": "docs/B3实际读图与剩余问题.md",
+      "bytes": 3786,
+      "sha256": "2292b0ea07aa061d6f3fcd6ae2bc8d8471583adbc43ee3b1bd6e024d17027938"
+    },
+    {
+      "path": "docs/参考观察与制作决策.md",
+      "bytes": 3751,
+      "sha256": "07ff4e6cf3f2460f910e06f0c2f2a3f1b87c82d5c15dc2e587650a67a5cf9e1b"
+    },
+    {
+      "path": "assets/OFL_NotoSansSC.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/FONT_NOTICE.txt",
+      "bytes": 253,
+      "sha256": "3e3555b9536a600252f3ac1622a182c5dda5aeae38734ea2427c4d8f9c87d636"
+    },
+    {
+      "path": "assets/NotoSansSC.ttf",
+      "bytes": 17772300,
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    },
+    {
+      "path": "logs/ARI8_round2_b3_validation.json",
+      "bytes": 3265,
+      "sha256": "d85fc9d205c8c5447653b686ae2cc76d7b60a22acb4fb9bbac39f465febd7ba5"
+    },
+    {
+      "path": "previews/b3_day_1440x1080_256spp.png",
+      "bytes": 1842950,
+      "sha256": "f588fd153ddfeb4d506c0bc85ed6dee364b524ef68e817cffdab30f6e2521599",
+      "size": [
+        1440,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "previews/b3_red_1440x1080_256spp.png",
+      "bytes": 1767532,
+      "sha256": "b4371e40673158674d2ce5c7ad125dd859884737229da06ed1ef6c55b957c13b",
+      "size": [
+        1440,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "previews/b3_reveal_1440x1080_256spp.png",
+      "bytes": 1596668,
+      "sha256": "20e2a27ae0d6a4f1ab4e1d48f9e406023e4a6a1b1118fca1d71fc0a5e07e336b",
+      "size": [
+        1440,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "previews/a3_a6_vs_b3_review.jpg",
+      "bytes": 667860,
+      "sha256": "a7522ebc9f99ad0987bf46d8a21a1af761fda6ee942b7d5beccda54c668fe227",
+      "size": [
+        1440,
+        1292
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "previews/b3_day_red_same_camera.jpg",
+      "bytes": 347269,
+      "sha256": "dae273bda10b169ae9668d3295da8286230356f8c0099e6722765fddf3a11654",
+      "size": [
+        1440,
+        694
+      ],
+      "mode": "RGB"
+    }
+  ]
+}

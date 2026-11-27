@@ -1,0 +1,245 @@
+{
+  "created_at_shanghai": "2026-11-25 15:40:06",
+  "status": "one day lookdev candidate; not cinematic/artistic approval",
+  "full_sequence_started": false,
+  "own_render_jobs_completed": true,
+  "files": [
+    {
+      "path": "scene/ARI8_surface_d3.blend",
+      "bytes": 85901941,
+      "sha256": "00a4991f52cb8f27392cf53c9cbdfe15170faa8a523d9c10b2835c85981840b2"
+    },
+    {
+      "path": "build_surface.py",
+      "bytes": 13337,
+      "sha256": "76d72a5d2f8e1830e152b30b608c00ee081c82198e1ca3a125a283af459c6f80"
+    },
+    {
+      "path": "build_surface_d3_source.py",
+      "bytes": 13337,
+      "sha256": "76d72a5d2f8e1830e152b30b608c00ee081c82198e1ca3a125a283af459c6f80"
+    },
+    {
+      "path": "make_surface_maps_d2.py",
+      "bytes": 4511,
+      "sha256": "e30340d811fc900f2c4875f6355b3c7da44111c279590e3a899204280e6d75fc"
+    },
+    {
+      "path": "render_surface.py",
+      "bytes": 1157,
+      "sha256": "25a34a97ebcd59d04b8f57b0326fdc3e2fb55e64aecbc884c5be6a84295df9aa"
+    },
+    {
+      "path": "validate_surface.py",
+      "bytes": 1798,
+      "sha256": "d96d945aee1ddb90ac262381912cc23250cb685cfdacfc39b04b9558e0f6b4d7"
+    },
+    {
+      "path": "make_review.py",
+      "bytes": 1675,
+      "sha256": "800a6b169d2fd6cf3fb062b35992fa3fc59edeb3d1074bb6f906be797f5a9e74"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3914,
+      "sha256": "f6156ffd06f6d0ff14fdbf403d604b811efd8a2f5b84fb5cc66f36b19414ab1e"
+    },
+    {
+      "path": "CURRENT_VERSION.txt",
+      "bytes": 125,
+      "sha256": "22155961939ba7c96f43940f72b7eac83f553b1fef1a642df9f064575f49ee1d"
+    },
+    {
+      "path": "logs/d3_validation.json",
+      "bytes": 1509,
+      "sha256": "55e102d4d5f87a629c0b3ae3b6bab7497f75087b6011a4c46b9a0dc17e1efc1b"
+    },
+    {
+      "path": "logs/d3_day_render.json",
+      "bytes": 411,
+      "sha256": "9cd2e24ed49db88c3ccea30d1e5a64bb1b9b5c9ef4147d0588ed17d366efef4a"
+    },
+    {
+      "path": "docs/03_D3实际读图与差距.md",
+      "bytes": 4046,
+      "sha256": "bc38111c9c9df71968500ae14d2370c9e41b65c8ad0d44e01c5abda4020f1c0b"
+    },
+    {
+      "path": "docs/01_读图诊断与修改靶点.md",
+      "bytes": 1905,
+      "sha256": "ede857022d47be0487f42b201b6fb00b1f0b9f1b293ee4198b97e514dd08704b"
+    },
+    {
+      "path": "docs/02_诊断迭代记录.md",
+      "bytes": 1083,
+      "sha256": "93c0988ae863846d41347d60e52bf77754eab3ccb205e7035200e6378f74de98"
+    },
+    {
+      "path": "assets/PolyHaven_SOURCES.json",
+      "bytes": 2049,
+      "sha256": "52c0a9a99b6ab76ad7220c45c55f99f530c8c145245fe57a454273693773186f"
+    },
+    {
+      "path": "assets/painted_plaster_wall_disp_2k.png",
+      "bytes": 6821414,
+      "sha256": "d06ef5198c90a6d2bd0cbecb2b15bdbcb572d43c06c5ca2f7ca792dff120ffbb",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "path": "assets/painted_plaster_wall_rough_2k.jpg",
+      "bytes": 1595466,
+      "sha256": "35aad595469533cc3b7cc209cc6c7e065d660211f02c867f4492d3b371b1fee1",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "path": "assets/painted_plaster_wall_diff_2k.jpg",
+      "bytes": 3132937,
+      "sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "path": "assets/painted_plaster_wall_nor_gl_2k.jpg",
+      "bytes": 4048392,
+      "sha256": "2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "path": "assets_d2/enamel_left_color.png",
+      "bytes": 369340,
+      "sha256": "c1162cfe07c2c81695e7434495408462dcae704bb05e7f0ad184905d771e6840",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/floor_contact_mask.png",
+      "bytes": 5732,
+      "sha256": "44a528d9bf49b19fb7eb7b34c0c215dfb6f3a44ced383de6025ea61c1d75234c",
+      "size": [
+        768,
+        5120
+      ]
+    },
+    {
+      "path": "assets_d2/wall_right_color.png",
+      "bytes": 455340,
+      "sha256": "b25d3f6b2e346508d62e64eddc6c558edd80acd8bbc04a11d9c3e558c6275f74",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/wall_left_color.png",
+      "bytes": 467991,
+      "sha256": "21ee9af9eb6f447a4a90615b36d93271deed57b42c5a819b9aa4f0e5b1d04b37",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/wall_right_rough.png",
+      "bytes": 98448,
+      "sha256": "5013253f61992d615a351981c491e196ea925b00893f7834806e9d0c96b65d6c",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/steel_contact_color.png",
+      "bytes": 161045,
+      "sha256": "395b1db043d01690075206654178a7baa5ae0982adf825f7ead425be5d4afc49",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/wall_left_rough.png",
+      "bytes": 103214,
+      "sha256": "64fdbb6f952cd904a60d67c41ac1f944eed73b8de4fbe71b260248786af81205",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "assets_d2/enamel_right_color.png",
+      "bytes": 366111,
+      "sha256": "4f479522e9bf7938eb04d9e8829119e4490ad9bf29d9525362b6d02107ff7d0c",
+      "size": [
+        5120,
+        768
+      ]
+    },
+    {
+      "path": "previews/d3_day_1440x1080_256spp.png",
+      "bytes": 1892547,
+      "sha256": "76424f482522e043497f3a77436cbad9dd0eee95000c6992ac5a6556fde9a0b6",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/c4_vs_d3_same_camera.jpg",
+      "bytes": 379629,
+      "sha256": "c2f533d279c7512ae2f193febcf06053227be57bf52992902f3065e79eff888a",
+      "size": [
+        1440,
+        686
+      ]
+    },
+    {
+      "path": "previews/d3_crop_A_wall_coats_native.png",
+      "bytes": 214943,
+      "sha256": "3f5cca238d9fd43fe26af1da4735d9a61c056ffe33bf034c57992c199db6c8c2",
+      "size": [
+        390,
+        510
+      ]
+    },
+    {
+      "path": "previews/d3_crop_B_sill_frame_native.png",
+      "bytes": 212224,
+      "sha256": "541641831d7a32deba193c6d0e2604bca5a3265a7b9c8fc20ff90ffc6620bc7a",
+      "size": [
+        410,
+        500
+      ]
+    },
+    {
+      "path": "previews/c4_d3_crop_A_wall_coats_compare.png",
+      "bytes": 420025,
+      "sha256": "6f8267e4db7380a2b1f598202c040b7825855b2d9a6d43529da37112761b0334",
+      "size": [
+        780,
+        560
+      ]
+    },
+    {
+      "path": "previews/c4_d3_crop_B_sill_frame_compare.png",
+      "bytes": 421675,
+      "sha256": "ff92c4ffac6e45f969cd18bf447f8f3ed8757d652be810acb369aecc3be4a1c4",
+      "size": [
+        820,
+        550
+      ]
+    }
+  ]
+}

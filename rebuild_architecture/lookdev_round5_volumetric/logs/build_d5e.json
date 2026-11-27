@@ -1,0 +1,56 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "output": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round5_volumetric/scene/ARI8_volume_d5e.blend",
+  "sun_energy": 13.0,
+  "sun_color": [
+    1.0,
+    0.8700000047683716,
+    0.699999988079071
+  ],
+  "sun_travel": [
+    -0.8464304804801941,
+    0.1904468685388565,
+    -0.4972779154777527
+  ],
+  "sky_strength": 0.09,
+  "exposure": -0.25,
+  "volume": {
+    "object": "D5 corridor air volume / principled, not world fog",
+    "bounds_xyz": [
+      3.28,
+      25.4,
+      3.28
+    ],
+    "density_range": [
+      0.015,
+      0.026
+    ],
+    "anisotropy": 0.66,
+    "world_volume": false,
+    "compositor_beams": false
+  },
+  "camera": {
+    "name": "POV WALK refined / same for day and red",
+    "location": [
+      0.6800000071525574,
+      -2.200000047683716,
+      1.5499999523162842
+    ],
+    "lens": 45.0,
+    "eye_height": 1.5499999523162842,
+    "same_as_D3": false
+  },
+  "production": [
+    1440,
+    1080,
+    24,
+    600,
+    1024,
+    256,
+    0.003
+  ],
+  "volume_step_rate": 0.6,
+  "volume_bounces": 1,
+  "full_sequence_started": false,
+  "red_version_rendered": false
+}

@@ -1,0 +1,10 @@
+# Regenerable caches and editor leftovers — never commit these
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+*.blend1
+*.tmp
+.DS_Store
+Thumbs.db
+.nfs*

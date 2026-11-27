@@ -1,0 +1,14 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/scene/ARI8_life_c4.blend",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/previews/c4_detail_1440x1080_256spp.png",
+  "phase": "detail",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "samples": 256,
+  "camera": "POV LIFE detail / eye height 1.65m",
+  "elapsed_seconds": 440.59,
+  "overrides_saved": false,
+  "animation_rendered": false
+}

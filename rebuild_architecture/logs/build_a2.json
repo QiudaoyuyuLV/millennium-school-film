@@ -1,0 +1,13 @@
+{
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/scene/ARI8_architecture_a2.blend",
+  "objects": 2484,
+  "phase": "architectural reconstruction, not final film",
+  "camera_height": 1.65,
+  "camera_lens": 24,
+  "final_resolution": [
+    1440,
+    1080
+  ],
+  "final_samples": 1024,
+  "rendered_animation": false
+}

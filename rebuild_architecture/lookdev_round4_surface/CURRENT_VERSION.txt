@@ -1,0 +1,3 @@
+D3 DAY surface/lookdev candidate, NOT artistic final approval
+scene/ARI8_surface_d3.blend
+docs/03_D3实际读图与差距.md

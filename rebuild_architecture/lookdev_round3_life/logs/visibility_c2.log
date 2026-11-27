@@ -1,0 +1,11 @@
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+RAY jacket Architrave outer trim <Vector (-1.4375, -1.8306, 1.0734)>
+RAY desk 240mm masonry left wall.001 <Vector (-1.7495, -0.7000, 1.0541)>
+RAY window 240mm masonry left wall <Vector (-1.5000, -3.6935, 1.6753)>
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:31:21)
+Read blend: "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/scene/ARI8_life_c2.blend"
+
+Blender quit

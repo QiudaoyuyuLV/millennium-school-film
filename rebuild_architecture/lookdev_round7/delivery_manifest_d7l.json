@@ -1,0 +1,58 @@
+{
+  "round": "D7l",
+  "dir": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7",
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round4_surface/scene/ARI8_surface_d3.blend",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/scene/ARI8_shafts_d7l.blend",
+  "hero": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/previews/d7l_1440x1080_512spp.png",
+  "review": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/previews/d5e_d6e_vs_d7l_review.jpg",
+  "crops": {
+    "shafts_air": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/previews/d7l_crop_shafts_air_native.png",
+    "shafts_floor": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/previews/d7l_crop_shafts_floor_native.png",
+    "wear_door": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round7/previews/d7l_crop_wear_door_native.png"
+  },
+  "params": {
+    "density": 0.013,
+    "albedo": 0.5,
+    "aniso": 0.75,
+    "sun": 32,
+    "sky": 0.008,
+    "exposure": -0.5,
+    "elev": 33,
+    "azim": 30,
+    "cam": [
+      0.15,
+      -2.4,
+      1.55
+    ],
+    "view": [
+      0.15,
+      0.987,
+      -0.04
+    ],
+    "lens": 45,
+    "camera_sun_angle_deg": 59.9,
+    "look": "AgX - High Contrast",
+    "volume_bounces": 1,
+    "world_volume_scatter": false,
+    "volume_light_link": "sun_only",
+    "samples_hero": 512,
+    "threads": 6,
+    "elapsed_seconds": 1741.88,
+    "finished_local": "2026-11-25 18:24 Asia/Shanghai"
+  },
+  "production_in_blend": {
+    "res": [
+      1440,
+      1080
+    ],
+    "samples": 1024,
+    "min": 256,
+    "threshold": 0.003,
+    "color_depth": "16",
+    "motion_blur": true
+  },
+  "self_review": "floor sheets countable (>=6); aerial tyndall visible as a bundle but not clearly 5 separate frame-cut blades; closed end ok; windows not blown; not full-frame fog; wear almost unreadable; not cinematic; not complete by the stated gate",
+  "old_files_deleted": false,
+  "sequence_rendered": false,
+  "touched_mark1_chrome_river_ari9": false
+}

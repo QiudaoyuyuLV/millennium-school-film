@@ -1,0 +1,37 @@
+[
+  {
+    "file": "scene/ARI8_school_FINAL_r5.blend",
+    "bytes": 9316714,
+    "sha256": "3b3d983ce68a6a482982a6a8d9eff569afa8fed1da3ac931178070d0a1e1d5ca"
+  },
+  {
+    "file": "build_school.py",
+    "bytes": 17043,
+    "sha256": "265cf1675cce39c1e60e5faf3b8c8d54089522593054f4f8dfe1d5a5fabe5a78"
+  },
+  {
+    "file": "make_assets.py",
+    "bytes": 1274,
+    "sha256": "d7aa27be10d126fb6c8e70e6c6bc93c2b1e7df988eaf5084b71d672962f6b098"
+  },
+  {
+    "file": "render_keyframes.py",
+    "bytes": 895,
+    "sha256": "1dda49f415f6b1310223a616dde87fdb3243bff8f3a28af65ccd0f944f89bd5b"
+  },
+  {
+    "file": "validate_scene.py",
+    "bytes": 1736,
+    "sha256": "1e244907450caac1d0d40c7d623b3daa094e6d0e5ddbb2d8af7daaf473db9ba6"
+  },
+  {
+    "file": "docs/分镜与声音设计.md",
+    "bytes": 9316,
+    "sha256": "7bee670115196748700102589eaf68b0b00fcc71d1cdd8e35031a5dedf9f7cc1"
+  },
+  {
+    "file": "docs/验证记录.md",
+    "bytes": 4023,
+    "sha256": "d2124b45283624d2e3e2c4a82c1f023b2b872c0ecd43aa5e5f4f0e8d652eff1b"
+  }
+]

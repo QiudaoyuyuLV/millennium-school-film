@@ -1,0 +1,5 @@
+scene/ARI8_architecture_a6.blend
+Architecture/lookdev candidate; NOT final film or a movie-quality certification
+Main image: previews/a3_day_1440x1080_256spp.png
+Red image: previews/a6_red_960x720_128spp.png
+No full animation; no Mark1 operations

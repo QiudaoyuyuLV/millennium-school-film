@@ -1,0 +1,30 @@
+{
+  "status": "PASS construction settings and transition only",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/scene/ARI8_architecture_a4.blend",
+  "final_resolution": [
+    1440,
+    1080
+  ],
+  "final_samples": 1024,
+  "fps": 24,
+  "frames": 600,
+  "camera_static": "one critical composition, not rebuilt 25s path",
+  "phase_checks": {
+    "168": {
+      "red_cloth_hidden": true,
+      "exposure": 0.3499999940395355,
+      "sun_energy": 3.299999952316284
+    },
+    "169": {
+      "red_cloth_hidden": false,
+      "exposure": 0.3499999940395355,
+      "sun_energy": 3.299999952316284
+    }
+  },
+  "preview_resolution": [
+    960,
+    720
+  ],
+  "preview_samples": 128,
+  "rendered_animation": false
+}

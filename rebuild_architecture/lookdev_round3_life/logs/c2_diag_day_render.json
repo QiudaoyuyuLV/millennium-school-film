@@ -1,0 +1,14 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/scene/ARI8_life_c2.blend",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/previews/c2_diag_day_800x600_96spp.png",
+  "phase": "day",
+  "resolution": [
+    800,
+    600
+  ],
+  "samples": 96,
+  "camera": "POV WALK refined / same for day and red",
+  "elapsed_seconds": 37.02,
+  "overrides_saved": false,
+  "animation_rendered": false
+}

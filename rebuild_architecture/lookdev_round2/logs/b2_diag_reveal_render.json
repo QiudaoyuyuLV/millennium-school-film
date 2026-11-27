@@ -1,0 +1,14 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round2/scene/ARI8_round2_b2.blend",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round2/previews/b2_diag_reveal_800x600_96spp.png",
+  "phase": "reveal",
+  "resolution": [
+    800,
+    600
+  ],
+  "samples": 96,
+  "camera": "POV REVEAL through real cloth gap",
+  "elapsed_seconds": 54.0,
+  "overrides_saved": false,
+  "animation_rendered": false
+}

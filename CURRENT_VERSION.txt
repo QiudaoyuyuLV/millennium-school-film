@@ -1,0 +1,3 @@
+ARI8_school_FINAL_r5.blend
+status: lookdev samples reviewed; not final film
+No full animation rendered; no Mark1 operations

@@ -1,0 +1,17 @@
+{
+  "input": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round5_volumetric/scene/ARI8_volume_d5b.blend",
+  "out": "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round5_volumetric/previews/d5b_diag_800x600_128spp.png",
+  "resolution": [
+    800,
+    600
+  ],
+  "samples": 128,
+  "adaptive_min": 48,
+  "threshold": 0.019999999552965164,
+  "volume_step_rate": 1.0,
+  "denoiser": "OPENIMAGEDENOISE",
+  "elapsed_seconds": 176.12,
+  "overrides_saved": false,
+  "animation_rendered": false,
+  "threads": 4
+}

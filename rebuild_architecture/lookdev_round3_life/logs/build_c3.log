@@ -1,0 +1,13 @@
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+VISIBILITY jacket Student desk timber top.001 <Vector (-2.4406, 0.0490, 0.7498)>
+VISIBILITY desk LIFE C / interrupted exercise on near classroom desk / sepa.013 <Vector (-2.6979, 0.9830, 0.7849)>
+Info: Packed 2 file(s)
+Info: Saved as "ARI8_life_c3.blend"
+LIFE_BUILD_SAVED /workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round3_life/scene/ARI8_life_c3.blend {'cup': [0.8754, 0.2989, 2.5107], 'notebook': [0.8168, 0.309, 2.9714], 'notice': [0.1972, 0.5253, 4.3818], 'jacket': [0.0681, 0.3253, 5.2177], 'desk_work': [0.1061, 0.3619, 5.5965]}
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:31:21)
+Read blend: "/workspace/films/ARI-8_millennium_school_20261125/rebuild_architecture/lookdev_round2/scene/ARI8_round2_b3.blend"
+
+Blender quit

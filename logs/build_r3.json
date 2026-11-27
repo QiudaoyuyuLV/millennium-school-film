@@ -1,0 +1,22 @@
+{
+  "blender": "4.5.10 LTS",
+  "blend": "/workspace/films/ARI-8_millennium_school_20261125/scene/ARI8_school_FINAL_r3.blend",
+  "objects": 700,
+  "cloth_objects": 45,
+  "event_frame": 169,
+  "resolution": [
+    1440,
+    1080
+  ],
+  "frames": 600,
+  "samples": 1024,
+  "camera_bounds": {
+    "x": [
+      0,
+      1.21
+    ],
+    "eye_height": 1.64
+  },
+  "font_glyphs": "verified by make_assets.py",
+  "rendered_animation": false
+}

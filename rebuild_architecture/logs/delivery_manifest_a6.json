@@ -1,0 +1,32 @@
+[
+  {
+    "file": "scene/ARI8_architecture_a6.blend",
+    "bytes": 59981640,
+    "sha256": "65fead3acf37781a95dfb41e337d75665f3460a8ef8849670d689a3ba0ad5ce4"
+  },
+  {
+    "file": "build_architecture.py",
+    "bytes": 30736,
+    "sha256": "041ff6904173100ba78c2796ad59c85fcf5a53abc20e8f2c7d2f0b782f961390"
+  },
+  {
+    "file": "previews/a3_day_1440x1080_256spp.png",
+    "bytes": 1849801,
+    "sha256": "2a460d691f0d090c72a11aac76b3d0ea9170b96b762959262a6f384aeea66a59"
+  },
+  {
+    "file": "previews/a6_red_960x720_128spp.png",
+    "bytes": 870457,
+    "sha256": "6d4c4a6ca2cbc9b6a13f8bec83329ec756c1542a0aca318e9067090e292ab115"
+  },
+  {
+    "file": "previews/r5_vs_rebuilt_a6.jpg",
+    "bytes": 376104,
+    "sha256": "00340ee54975a3bc7296c1c7caee16a90edd7b9076f604a2bb75ee353ab2a512"
+  },
+  {
+    "file": "assets/SOURCES.json",
+    "bytes": 1235,
+    "sha256": "f04776c3ceca8df0a112b3edda5d9f7d24bc32aa06417a09cfbaf082e3398445"
+  }
+]

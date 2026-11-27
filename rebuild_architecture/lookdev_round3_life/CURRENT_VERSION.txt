@@ -1,0 +1,3 @@
+C4 life lookdev candidate / not final approved
+scene/ARI8_life_c4.blend
+docs/C4实际读图与剩余问题.md

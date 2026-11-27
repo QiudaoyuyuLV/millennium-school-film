@@ -1,0 +1,104 @@
+{
+  "created_at_shanghai": "2026-11-25 16:33:42",
+  "status": "one day volumetric lookdev candidate; not cinematic/artistic approval",
+  "render_completed_cleanly": true,
+  "blender_residual_on_resume": false,
+  "re_rendered_after_resume": false,
+  "elapsed_seconds": 1710.05,
+  "full_sequence_started": false,
+  "red_version_rendered": false,
+  "files": [
+    {
+      "path": "scene/ARI8_volume_d5e.blend",
+      "bytes": 85945978,
+      "sha256": "6203fad95cf2d98a2c7b6c6db1a9fdf2b0a59ebafc82021396263b3e5f5a0e4b"
+    },
+    {
+      "path": "build_volume.py",
+      "bytes": 5896,
+      "sha256": "ff67f552a4ef8e7841a3dbb07d35808af41641e80e8ad39e51bee36acbda95a5"
+    },
+    {
+      "path": "build_volume_d5e_source.py",
+      "bytes": 5896,
+      "sha256": "ff67f552a4ef8e7841a3dbb07d35808af41641e80e8ad39e51bee36acbda95a5"
+    },
+    {
+      "path": "render_volume.py",
+      "bytes": 2109,
+      "sha256": "5506c6e47e80e7f1cb6968a873136a4fe5d8284bfc1da840079ea399667c19c9"
+    },
+    {
+      "path": "validate_volume.py",
+      "bytes": 2152,
+      "sha256": "3dd6df9694e5981a51e655bf9d01d42f64968d09934f11e3f45987648bf6e897"
+    },
+    {
+      "path": "make_review.py",
+      "bytes": 1450,
+      "sha256": "7528723b0e5c7e41739a8eec7bbd4ba6fa501bed0db96b89fadfffcd792cdc30"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2686,
+      "sha256": "92f395dfa292b3362919427e6f722df3be525bc8886622fb63920c678633a5b9"
+    },
+    {
+      "path": "CURRENT_VERSION.txt",
+      "bytes": 168,
+      "sha256": "d96209c1f53adf5c852dc9ea9f9eff7fffb794566cdd4d5b1b3740d2b284ffbb"
+    },
+    {
+      "path": "logs/d5e_validation.json",
+      "bytes": 1287,
+      "sha256": "3a643b41aaefb7910e0cb42d7bde895687a02606f14a0af7f224f8fcf7fd99e2"
+    },
+    {
+      "path": "logs/d5e_day_render.json",
+      "bytes": 588,
+      "sha256": "17a397676b76584b5df4a8acfdaea0ebf9114df46635b505bed175d07d685e5a"
+    },
+    {
+      "path": "docs/01_设计意图.md",
+      "bytes": 1140,
+      "sha256": "1c534af5e75552c040fa88cf283046fe3066292abc52592bd2c0552b31edb974"
+    },
+    {
+      "path": "docs/02_d5诊断自检.md",
+      "bytes": 1423,
+      "sha256": "78969ba4ab822a98302186bf523629dbcbc6566d68ffb0db595342345f2e0bc2"
+    },
+    {
+      "path": "docs/03_D5e实际读图与差距.md",
+      "bytes": 2790,
+      "sha256": "57d5a2fe894e1f24e10521bf2c134329df1c8087f2913b70473125201b1ab7df"
+    },
+    {
+      "path": "previews/d5e_day_1440x1080_512spp.png",
+      "bytes": 1741849,
+      "sha256": "edc257ea47a859d1aa763d5a31040ea704ebf3774b52d1aa28041e230b1eb296",
+      "size": [
+        1440,
+        1080
+      ]
+    },
+    {
+      "path": "previews/d3_vs_d5e_review.jpg",
+      "bytes": 364448,
+      "sha256": "777e83ef154fab2a6526bacac130ae6ef813a909848304dabded1dfdd8be84f2",
+      "size": [
+        1440,
+        700
+      ]
+    },
+    {
+      "path": "previews/d5e_crop_shafts_native.png",
+      "bytes": 165457,
+      "sha256": "8d561b841a84a36f28c96e2b92b52ef0df18a318dea9db18e8411047906e2494",
+      "size": [
+        460,
+        440
+      ]
+    }
+  ]
+}

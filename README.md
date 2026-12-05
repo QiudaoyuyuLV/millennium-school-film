@@ -1,10 +1,10 @@
 # ARI-8《千禧校园》（millennium-school-film）
 
-> **私有仓库。** 西敏寺短片《千禧校园》（项目编号 ARI-8）的源码、场景、文档、进度笔记、预览图与对比表。
+> 公开仓库。西敏寺短片《千禧校园》（项目编号 ARI-8）的源码、场景、文档、进度笔记、预览图与对比表。
 >
 > **接手入口：请先读 [`AGENTS.md`](AGENTS.md)。**
 >
-> GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽**，同一账号下所有仓库共享（官方文档：https://docs.github.com/en/billing/concepts/product-billing/git-lfs）。先前文档曾误写成「免费版约 1 GB」，那是写文档时的错误。本仓库按用户「只要最新」的决定，只收录最新版本；历史中间版本的 `.blend`、日志里的传输压缩包，以及材质源 zip 没有推上来。完整清单见 [`MANIFEST_NOT_UPLOADED.md`](MANIFEST_NOT_UPLOADED.md)。这些文件仍完整保留在制作目录 `/workspace/films/ARI-8_millennium_school_20261125/`，也已备份到夸克网盘文件夹 **「ARI-8_millennium_school_20261125」**（[分享链接](REDACTED)，提取码 REDACTED，私密链接）。没有删除、也没有移动原文件。
+> GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽**，同一账号下所有仓库共享（官方文档：https://docs.github.com/en/billing/concepts/product-billing/git-lfs）。先前文档曾误写成「免费版约 1 GB」，那是写文档时的错误。本仓库按用户「只要最新」的决定，只收录最新版本；历史中间版本的 `.blend`、日志里的传输压缩包，以及材质源 zip 没有推上来。完整清单见 [`MANIFEST_NOT_UPLOADED.md`](MANIFEST_NOT_UPLOADED.md)。这些文件仍完整保留在制作目录 `/workspace/films/ARI-8_millennium_school_20261125/`，也已备份到私有网盘文件夹 **「ARI-8_millennium_school_20261125」**（完整素材存放在私有网盘，链接不公开）。没有删除、也没有移动原文件。
 
 ## 项目目标
 

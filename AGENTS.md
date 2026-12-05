@@ -1,7 +1,7 @@
 # AGENTS.md — 《千禧校园》（ARI-8）接手入口
 
 > **其他代理接手本项目，请先读完本文件。**  
-> 私有仓库：https://github.com/QiudaoyuyuLV/millennium-school-film  
+> 仓库：https://github.com/QiudaoyuyuLV/millennium-school-film  
 > 更完整的背景与目录说明见 [`README.md`](README.md)。改动记录见 [`rebuild_architecture/lookdev_round11/PROGRESS.md`](rebuild_architecture/lookdev_round11/PROGRESS.md)。  
 > 动手前请先读创作规范仓库 https://github.com/QiudaoyuyuLV/ximinsi-creative-spec（入口同样是该仓库的 `AGENTS.md`）。
 
@@ -63,7 +63,7 @@ git lfs install
 git lfs pull
 ```
 
-仓库是私有的，需要有权限的账号。大二进制走 Git LFS。GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽**，同一账号下所有仓库共享。本仓库 LFS 约 **1.01 GiB**（586 个对象）。不要打印 `GH_TOKEN`。
+大二进制走 Git LFS。GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽**，同一账号下所有仓库共享。本仓库 LFS 约 **1.01 GiB**（586 个对象）。不要打印 `GH_TOKEN`。
 
 **不要把仓库克隆到** `/workspace/films/ARI-8_millennium_school_20261125`：同一盒子上这个原制作目录还在，且含有未进 GitHub 的旧文件。覆盖它会有丢失风险，也未经允许。
 
@@ -86,11 +86,9 @@ git lfs pull
 
 按用户「只要最新」的决定，有 **45 个文件、共 1.38 GB** 没有进 GitHub（旧版 `.blend`、日志传输 zip、材质源 zip）。清单见 [`MANIFEST_NOT_UPLOADED.md`](MANIFEST_NOT_UPLOADED.md)。当前用 `build_r12.py` 重建场景，**这些旧文件不是继续 R12N / 开全片所必需的**。
 
-完整备份在夸克：
+完整备份在私有网盘（链接不公开）：
 
 - 文件夹名：`ARI-8_millennium_school_20261125`
-- 分享链接：REDACTED
-- 提取码：`REDACTED`（私密链接）
 
 下载后按 MANIFEST 里的相对路径，放到与原制作目录相同的布局下。同一盒子上这些文件已经在原制作目录里，一般不必再下。网盘上目前有两份内容相同的该文件夹，未经用户明确允许不要删除任何一份。
 

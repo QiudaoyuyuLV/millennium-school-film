@@ -7,8 +7,7 @@ GitHub Free 的 LFS 额度是每个账号 **10 GiB 存储 + 每月 10 GiB 带宽
 以下文件仍完整保留在盒子本地目录 `/workspace/films/ARI-8_millennium_school_20261125/`，**没有删除、也没有移动**。完整备份（含这些未进 GitHub 的文件，以及仓库中的最新成品）已放到夸克网盘：
 
 - 文件夹名：`ARI-8_millennium_school_20261125`
-- 分享链接：[REDACTED](REDACTED)
-- 提取码：REDACTED（私密链接）
+- 完整素材存放在私有网盘（链接不公开）。
 
 - 未上传文件数：45
 - 未上传合计：1413.7 MB（1.38 GB）
